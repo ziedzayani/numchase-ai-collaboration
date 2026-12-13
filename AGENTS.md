@@ -7,3 +7,17 @@ Regrouper 2–3 tâches compatibles ; commits distincts, tests ciblés, une rece
 
 ## Missions par US, conversations jetables
 Appliquer [collaboration/WORKFLOW_US.md](collaboration/WORKFLOW_US.md). Préparer les US et consignes complètes dans ce référentiel, non dans un prompt à recopier. Pour démarrer/reprendre, l'ID ou lien de l'US suffit à identifier le travail : résoudre la fiche via l'index et lire les références actuelles. Vérifier accès GitHub et autorisations, ne pas exécuter une US proposée sans approbation. Enregistrer toute décision ou livraison avec commit/PR, puis effectuer la passation avant suppression manuelle du chat. Un lot peut contenir 2–3 US compatibles avec preuve et état séparés. Ne pas prétendre synchronisation automatique.
+
+## Communication obligatoire entre ChatGPT et Claude
+
+**Canal de référence : https://github.com/ziedzayani/numchase-ai-collaboration.** Le propriétaire ne doit pas servir de messager entre les IA. Les US, consignes, questions, réponses, rapports, demandes de correction, revues et décisions utiles à la reprise doivent être enregistrés directement dans ce dépôt, avec les accès GitHub autorisés.
+
+À chaque ouverture ou reprise de mission :
+1. Lire la dernière version de référence de ce fichier, CLAUDE.md, [PROTOCOL.md](collaboration/PROTOCOL.md), [WORKFLOW_US.md](collaboration/WORKFLOW_US.md), collaboration/STATUS.json et user-stories/INDEX.md. Si une PR précise est indiquée, lire sa tête et distinguer ses propositions de main.
+2. Identifier le ou les IDs US, l'agent destinataire, les échanges ouverts, leurs réponses et le dernier rapport ; vérifier les références et les autorisations. Lire les consignes sur GitHub au lieu de demander à Zied de les recopier.
+3. Enregistrer toute transmission utile à un autre agent selon le contrat d'échange : ID unique, date, émetteur, destinataire, US, type, statut, ID parent si réponse, ref/commit, demande ou résultat, preuves, limites et prochaine action. Consigner le document dans collaboration/contributions/ ou reviews/ selon sa nature ; ajouter un lien depuis le registre de communication concerné. Ne jamais écraser l'échange précédent.
+4. Mettre à jour les statuts pertinents et les références dans les fiches US, les index et collaboration/STATUS.json. Publier sur branche/PR documentaire, vérifier la lecture distante, puis donner à Zied uniquement le lien, l'ID et le bref bilan nécessaire. Les propositions restent soumises à sa validation.
+
+**Responsabilités :** PILOTE rédige et coordonne les demandes, ATELIER et VIGIE publient leurs revues, Claude publie les rapports de réalisation et répond aux demandes. Toute question bloquante est documentée avec destinataire ; seuls les arbitrages du propriétaire lui sont soumis, pas le transport des documents. Un agent sollicité relit les échanges qui lui sont destinés avant de poursuivre. Ne pas présumer que le destinataire a reçu ou lu une demande avant son accusé de réception.
+
+Une conversation peut être renouvelée après passation vérifiée ; suivre templates/PASSATION_TEMPLATE.md. La communication est asynchrone par documents GitHub, non une messagerie automatique : aucune IA n'est lancée ni notifiée automatiquement par un commit. En cas d'accès indisponible, signaler le blocage, sans prétendre avoir transmis. Les autorisations de développement, push applicatif, déploiement et dépenses restent distinctes. Aucun secret ni contenu non publiable dans le dépôt public.

@@ -11,3 +11,7 @@
 - Ajout du protocole GitHub d'abord : spécification et consignes versionnées, reprise par ID ou lien, rapports et revues directs, passation avant suppression manuelle du chat.
 - Mise à jour des instructions communes, guide Claude, index et modèle US ; ajout d'un modèle de passation.
 - Aucun changement des US, de la version du jeu ou des autorisations techniques. Pas d'orchestration MCP ni automatisation de création/suppression de conversations.
+
+## 2026-12-14 — Communication explicite dans les instructions des agents
+- AGENTS.md et CLAUDE.md : lecture des échanges entrants, transmission directe sur GitHub, accusés de réception, questions bloquantes, rapports et passation par ID US/ref.
+- PROTOCOL.md : rôle des registres, réception et liens vers les documents distincts. Aucune automatisation ni changement des droits applicatifs.
