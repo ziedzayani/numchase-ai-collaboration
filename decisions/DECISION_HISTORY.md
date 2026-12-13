@@ -8,3 +8,6 @@
 - 13/12/2026 : gel 1/2, fusion thème en cours, recette unique puis humains. Dépôt collaboration initialement demandé privé, propriétaire a ensuite explicitement autorisé public ; pas d'autorisation de publier code/actifs/secrets. La branche documentaire ne valide pas le jeu.
 Voir décisions identifiées D-001 à D-022. Dates exactes anciennes à compléter si messages originaux disponibles.
 Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dossier maître V7 (12/12/2026, avant V10.80), notamment registres V6/V7 et prompts ; R = rapports Claude transmis le 13/12/2026 dans PILOTE ; D = décisions explicites dans les échanges avec le propriétaire. Voir collaboration/contributions/2026-12-13-PILOTE.md. Les rapports ne sont pas des tests reproduits.
+
+## 13/12/2026 — Organisation opérationnelle des US
+Zied précise que le dépôt doit servir à préparer les US et échanger les consignes et les rapports sans copier-coller entre ChatGPT et Claude, puis reprendre via une conversation associée à un ou plusieurs IDs d'US. Les conversations peuvent être supprimées manuellement après passation durable. Cette orientation complète le protocole documentaire et ne donne pas de nouvelle autorisation applicative. Mise en œuvre documentaire : [WORKFLOW_US.md](../collaboration/WORKFLOW_US.md).

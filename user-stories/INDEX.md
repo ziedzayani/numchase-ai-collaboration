@@ -28,3 +28,6 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US-EVENT-01](implemented/US-EVENT-01.md) | Événements dynamiques / Studio | Rapporté | V10.64 selon H ; recette DEV non faite |
 
 Les lots 1–3 US04F figurent dans US04F, les lots 6–9 US04A dans US04A et le registre anomalies. Les commandes CG ne sont pas renumérotées en US. Aucun dossier validated rempli sans preuve de validation correspondante.
+
+## Reprendre une US dans une nouvelle conversation
+Les IDs sont stables même si les fichiers changent de dossier. Consulter [le flux GitHub d'abord](../collaboration/WORKFLOW_US.md) ; ouvrir la fiche et les décisions/rapports référencés à la ref appropriée. Les rapports et revues sont versionnés dans ce dépôt. Aucun besoin de recopier la spécification entre les IA si leurs accès GitHub sont disponibles.

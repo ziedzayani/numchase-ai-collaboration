@@ -12,3 +12,6 @@ Le référentiel n'est ni une spécification exhaustive du moteur ni un ordre de
 
 ## Données publiques
 Ne jamais déposer secrets, données de joueurs, identifiants confidentiels, APK, sources du jeu, clés, captures de comptes ni ressources graphiques originales sans autorisation de diffusion. Les dossiers d'assets contiennent des index de provenance, pas de fausses images. Les documents techniques restent au niveau des contrats et contrôles ; détails sensibles à conserver dans le canal privé. Git ne remplace pas une recette physique. Les agents proposent des PR, ne s'autovalident pas et ne modifient jamais les dépôts applicatifs depuis ce mandat.
+
+## Travailler sans copier-coller
+Le [flux par US](collaboration/WORKFLOW_US.md) définit le mode de fonctionnement : préparer la fiche et la demande de réalisation directement sur GitHub, ouvrir une conversation avec son ID ou son lien, publier les rapports et revues sur GitHub, puis clôturer avec une passation durable. Une conversation peut traiter plusieurs US compatibles. GitHub remplace l'historique du chat comme source de référence ; aucun agent n'est lancé ni chat supprimé automatiquement. Utiliser le [modèle de passation](templates/PASSATION_TEMPLATE.md).
