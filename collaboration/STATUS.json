@@ -5,9 +5,9 @@
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
-    "main_reported": "e893a4d",
-    "version_reported": "10.89",
-    "version_code": 226,
+    "main_reported": "b1babf6",
+    "version_reported": "10.91",
+    "version_code": 228,
     "cumulative_candidate": {
       "version": "10.90",
       "version_code": 227,
@@ -101,9 +101,11 @@
       "us": "US04A-CORR-01",
       "issue": "BUG-019",
       "implementation_started": true,
-      "implemented_on": "30097522be07a44cfbca4c3c55299b672edda221",
-      "rebase_required": true,
-      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md"
+      "implemented_on": "0f01232 (V10.91/228)",
+      "rebase_required": false,
+      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md",
+      "pushed": true,
+      "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
     },
     {
       "id": "PILOTE-20261214-PAUSE-CORR-01",
@@ -114,9 +116,11 @@
       "us": "US-PAUSE-01-CORR-01",
       "issue": "BUG-020",
       "implementation_started": true,
-      "implemented_on": "30097522be07a44cfbca4c3c55299b672edda221",
-      "rebase_required": true,
-      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md"
+      "implemented_on": "0f01232 (V10.91/228)",
+      "rebase_required": false,
+      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md",
+      "pushed": true,
+      "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
     },
     {
       "id": "PILOTE-20261214-US04B-AMEL-01",
@@ -128,9 +132,11 @@
       "implementation_started": true,
       "lot_a": "IMPLEMENTED",
       "lot_b": "NOT_STARTED",
-      "implemented_on": "30097522be07a44cfbca4c3c55299b672edda221",
-      "rebase_required": true,
-      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04B-AMEL-01.md"
+      "implemented_on": "0f01232 (V10.91/228)",
+      "rebase_required": false,
+      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04B-AMEL-01.md",
+      "pushed": true,
+      "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
     },
     {
       "id": "CLAUDE-20261214-CORR-01",
@@ -155,7 +161,10 @@
         "6a3025a"
       ],
       "apk": null,
-      "pushed": false
+      "pushed": true,
+      "rebase_required": false,
+      "implemented_on": "0f01232 (V10.91/228)",
+      "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
     },
     {
       "id": "CLAUDE-20261214-AMEL-01",
@@ -170,7 +179,10 @@
         "6a3025a"
       ],
       "apk": null,
-      "pushed": false
+      "pushed": true,
+      "rebase_required": false,
+      "implemented_on": "0f01232 (V10.91/228)",
+      "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
