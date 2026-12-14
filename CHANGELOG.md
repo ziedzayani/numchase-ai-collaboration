@@ -29,3 +29,6 @@
 
 ## 2026-12-14 — US04B-AMEL-01
 - Proposition PILOTE de simplification des textes de jeu, avec inventaire des faits obligatoires, exemples FR, contrôle sémantique et recette humaine. Cadres, thème, carnet, moteur et règles exclus. Aucun développement lancé.
+
+## 2026-12-15 — US05A-AMEL-01
+- Proposition de découverte progressive des pouvoirs au Port, deux cadeaux limités à autoriser, contrôles d'idempotence et recette humaine. Aucun développement lancé.
