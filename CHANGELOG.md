@@ -15,3 +15,6 @@
 ## 2026-12-14 — Communication explicite dans les instructions des agents
 - AGENTS.md et CLAUDE.md : lecture des échanges entrants, transmission directe sur GitHub, accusés de réception, questions bloquantes, rapports et passation par ID US/ref.
 - PROTOCOL.md : rôle des registres, réception et liens vers les documents distincts. Aucune automatisation ni changement des droits applicatifs.
+
+## 2026-12-14 — Recette physique cumulative
+- Ajout des cas de test sur téléphones, du protocole novices et du modèle de résultats, liés à la stratégie QA. Aucun test déclaré exécuté ni release validée ; commerce conditionnel sans activation.

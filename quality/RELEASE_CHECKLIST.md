@@ -11,3 +11,6 @@
 - [ ] Si services ultérieurs autorisés : test Firestore réel/règles/Functions, Auth/AppCheck/Integrity, Billing/RTDN, UMP/AdMob, consentement/âge, panne/revocation, budget et interrupteurs. Ne pas confondre simulation et réel.
 - [ ] Mettre à jour STATUS, changelog, décisions, anomalies et rapport de passation. Pas d'APK ici.
 Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dossier maître V7 (12/12/2026, avant V10.80), notamment registres V6/V7 et prompts ; R = rapports Claude transmis le 13/12/2026 dans PILOTE ; D = décisions explicites dans les échanges avec le propriétaire. Voir collaboration/contributions/2026-12-13-PILOTE.md. Les rapports ne sont pas des tests reproduits.
+
+## Cas détaillés
+Utiliser [RECETTE_PHYSIQUE.md](RECETTE_PHYSIQUE.md) et [RECETTE_NOUVEAUX_JOUEURS.md](RECETTE_NOUVEAUX_JOUEURS.md) ; l'état de chaque cas reste NOT_RUN jusqu'à preuve. Reporter version et résultats avec [le modèle](PHYSICAL_TEST_RESULT_TEMPLATE.md).
