@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "contributor": "PILOTE",
   "repository_visibility": "public",
   "scope": "documentation_only",
@@ -14,7 +14,13 @@
       "status": "PROPOSED",
       "confirmed": false
     },
-    "release_validated": false
+    "release_validated": false,
+    "source_review": {
+      "observed_ref": "30097522be07a44cfbca4c3c55299b672edda221",
+      "scope": "US04A static only",
+      "date": "2026-12-14",
+      "physical_capture_version_confirmed": false
+    }
   },
   "sessions": [
     {
@@ -85,6 +91,16 @@
       "to": "VIGIE",
       "status": "BLOCKED",
       "reference": "quality/TEST_STRATEGY.md"
+    },
+    {
+      "id": "PILOTE-20261214-US04A-CORR-01",
+      "from": "PILOTE",
+      "to": "Claude gameplay / cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/approved/US04A-CORR-01.md",
+      "us": "US04A-CORR-01",
+      "issue": "BUG-019",
+      "implementation_started": false
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

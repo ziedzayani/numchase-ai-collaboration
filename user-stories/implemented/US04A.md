@@ -13,3 +13,6 @@ Vérifier le contrat métier indiqué, tester cas limites/public vs secret/annul
 
 ## Ressources
 Source historique ou rapport référencé ci-dessus, [inventaire des actifs](../../assets/references/INDEX.md). Les originaux ne sont pas tous disponibles publiquement. Cette fiche consolide les exigences connues ; les critères détaillés non retrouvés restent à compléter par le détenteur du prompt original.
+
+## Correction ciblée demandée le 14/12/2026
+Le test physique de Zied révèle une lettre affichée comme une question classique pour un double intervalle. Audit statique Git + APK V10.89 confirme couverture déclarative historiquement partielle. Voir [US04A-CORR-01](../approved/US04A-CORR-01.md) et [audit](../../reviews/game-design/2026-12-14-US04A-CORR-01.md). Ne pas rouvrir les règles, plans, moteur ni carnet ; pas de validation globale déduite.

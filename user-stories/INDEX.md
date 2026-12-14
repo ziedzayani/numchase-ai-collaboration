@@ -9,6 +9,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US03B](implemented/US03B.md) | Pédagogie | Rapporté | Historique ; US04F plus récent |
 | [US04](implemented/US04.md) | Grande Évolution | Rapporté | V10.68 développement terminé selon H |
 | [US04A](implemented/US04A.md) | La Grande Diversité | Rapporté | V10.77 développement, tests 0d4744d ; audit Wi-Fi réel restant |
+| [US04A-CORR-01](approved/US04A-CORR-01.md) | Indices d'investigation déclaratifs et cohérents | Correction approuvée dans son objectif, prête à lancer | Prochaine cumulative ; BUG-019, audit statique 14/12 |
 | [US04B](implemented/US04B.md) | Le Plaisir de Jouer | Rapporté | V10.79 ; US04G réorganise visuel |
 | [US04C](implemented/US04C.md) | Le Prestige des Certificats | Rapporté | V10.75 ; physique restant |
 | [US04D](implemented/US04D.md) | Les Confrontations Légendaires | Rapporté | V10.77/79 ; sons différés |

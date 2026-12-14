@@ -119,3 +119,6 @@ Date de préparation : 14/12/2026. PILOTE, avec méthode QA VIGIE depuis les fic
 
 ## Décision de sortie
 Pas de bêta validée si défaut critique (perte d'acquis, blocage, achat/débit incohérent, fuite de secret) ou P0 essentiel non résolu. Documenter les réserves, cas non couverts et version. Les cas commerciaux conditionnels restent N/A/BLOCKED pour bêta gratuite sans commerce ; pas de validation de ces fonctions sur une variante désactivée. VIGIE examine les preuves, ATELIER les écrans, PILOTE consolide, Zied décide. Ne pas rouvrir les chantiers gelés sauf correction justifiée. Nouveau rapport GitHub lié à la version et IDs de tests.
+
+## Complément ciblé — BUG-019 / US04A-CORR-01 (non exécuté)
+Voir [US04A-CORR-01](../user-stories/approved/US04A-CORR-01.md), AC01–AC07. Reproduire lettre double intervalle 1–3/22–24, OUI et NON, puis +5 ; vérifier véritable indice, moment avant fuite, sélection manuelle et absence de déduction automatique. Couvrir messages, fouille, observation, témoignages, filature et Duel express. Ne pas considérer le carnet modifiable. Sur scénario rare, demander profil TEST ; distinguer NOT_RUN/BLOCKED de PASS.

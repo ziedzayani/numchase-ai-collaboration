@@ -18,3 +18,7 @@
 
 ## 2026-12-14 — Recette physique cumulative
 - Ajout des cas de test sur téléphones, du protocole novices et du modèle de résultats, liés à la stratégie QA. Aucun test déclaré exécuté ni release validée ; commerce conditionnel sans activation.
+
+## 2026-12-14 — US04A-CORR-01
+- Audit statique Git privé et APK V10.89 : couverture déclarative historiquement limitée, double intervalle non couvert, Duel et carnet à isoler.
+- Ajout US de correction ciblée, BUG-019, matrice des clés, consigne Claude et complément recette. Aucun changement de code ni test de correction exécuté.
