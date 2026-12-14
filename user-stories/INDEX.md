@@ -27,6 +27,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US-TECH-02](implemented/US-TECH-02.md) | API36 | Rapporté | V10.75 puis V10.88 |
 | [US-TECH-03](implemented/US-TECH-03.md) | Externalisation images / confidentialité Wi-Fi / TEST-PROD | Rapporté | V10.83/85 ; physique restant |
 | [US-EVENT-01](implemented/US-EVENT-01.md) | Événements dynamiques / Studio | Rapporté | V10.64 selon H ; recette DEV non faite |
+| [US-PAUSE-01-CORR-01](backlog/US-PAUSE-01-CORR-01.md) | Suspension continue Pause → parcours du numéro → fermeture | Correction proposée, à lancer | P0 proposé ; BUG-020, audit statique 14/12 |
 
 Les lots 1–3 US04F figurent dans US04F, les lots 6–9 US04A dans US04A et le registre anomalies. Les commandes CG ne sont pas renumérotées en US. Aucun dossier validated rempli sans preuve de validation correspondante.
 

@@ -122,3 +122,6 @@ Pas de bêta validée si défaut critique (perte d'acquis, blocage, achat/débit
 
 ## Complément ciblé — BUG-019 / US04A-CORR-01 (non exécuté)
 Voir [US04A-CORR-01](../user-stories/approved/US04A-CORR-01.md), AC01–AC07. Reproduire lettre double intervalle 1–3/22–24, OUI et NON, puis +5 ; vérifier véritable indice, moment avant fuite, sélection manuelle et absence de déduction automatique. Couvrir messages, fouille, observation, témoignages, filature et Duel express. Ne pas considérer le carnet modifiable. Sur scénario rare, demander profil TEST ; distinguer NOT_RUN/BLOCKED de PASS.
+
+## Complément BUG-020 — pause et film (non exécuté)
+PHY-A07 (P0 proposé) : en Solo classique chronométré, après un déplacement, ouvrir Pause puis Revoir son parcours ; patienter plus longtemps que temps restant, en automatique et manuel. Vérifier aucun timeout/déplacement ; fermer par bouton ou Retour Android, patienter de nouveau. Pas de reprise après révélation du numéro. Comparer pause ordinaire/reprise, verrouillage, retour au premier plan, fin de partie et chronos spécifiques selon [US-PAUSE-01-CORR-01](../user-stories/backlog/US-PAUSE-01-CORR-01.md) AC01–AC08. Aucune modification du carnet ni du comportement Wi-Fi.

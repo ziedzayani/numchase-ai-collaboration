@@ -22,3 +22,7 @@
 ## 2026-12-14 — US04A-CORR-01
 - Audit statique Git privé et APK V10.89 : couverture déclarative historiquement limitée, double intervalle non couvert, Duel et carnet à isoler.
 - Ajout US de correction ciblée, BUG-019, matrice des clés, consigne Claude et complément recette. Aucun changement de code ni test de correction exécuté.
+
+## 2026-12-14 — BUG-020
+- Audit statique Git et APK : la suspension locale ne couvre pas le parcours du numéro depuis Pause ni sa fermeture.
+- US-PAUSE-01-CORR-01 proposée, recette et échange Claude ajoutés. Pas de correction ni de test physique exécuté ici.
