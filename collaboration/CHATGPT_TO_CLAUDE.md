@@ -12,3 +12,6 @@ Date : 2026-12-14 ; émetteur PILOTE ; destinataire Claude gameplay (session de 
 
 ## PILOTE-20261214-PAUSE-CORR-01
 Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; CORRECTION ; OPEN, à lancer par Zied. [US-PAUSE-01-CORR-01](../user-stories/backlog/US-PAUSE-01-CORR-01.md), BUG-020, [audit](../reviews/technical/2026-12-14-US-PAUSE-01-CORR-01.md). Compatible avec US04A-CORR-01, priorité P0 proposée, commits/tests ciblés séparés, recette cumulative unique. Ne pas modifier le moteur, le carnet ou les règles Wi-Fi. Attendre autorisation de lancement, rapport directement sur GitHub.
+
+## PILOTE-20261214-US04B-AMEL-01
+Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; REQUEST ; OPEN, à lancer par Zied. [US04B-AMEL-01](../user-stories/backlog/US04B-AMEL-01.md) : réduire le texte sans perdre d'information, respecter la chronologie et les effets réels, ne pas toucher aux cadres, au thème ni au carnet. Priorité P1 proposée, après P0 Pause et coordination US04A. Ne pas interrompre recette en cours. Rapport directement sur GitHub. Aucun lancement automatique.

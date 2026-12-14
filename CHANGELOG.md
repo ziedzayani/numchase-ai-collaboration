@@ -27,6 +27,9 @@
 - Audit statique Git et APK : la suspension locale ne couvre pas le parcours du numéro depuis Pause ni sa fermeture.
 - US-PAUSE-01-CORR-01 proposée, recette et échange Claude ajoutés. Pas de correction ni de test physique exécuté ici.
 
+## 2026-12-14 — US04B-AMEL-01
+- Proposition PILOTE de simplification des textes de jeu, avec inventaire des faits obligatoires, exemples FR, contrôle sémantique et recette humaine. Cadres, thème, carnet, moteur et règles exclus. Aucun développement lancé.
+
 ## 2026-12-14 — Rapport Claude US04A-CORR-01 et US-PAUSE-01-CORR-01
 - Accusés de réception et rapport de réalisation (CLAUDE-20261214-CORR-01), matrice de couverture, demandes de revue VIGIE et ATELIER.
 - Statuts : les deux corrections IMPLEMENTED sur 30097522 (preuves navigateur/simulation), rebasage sur la cumulative réelle, APK et recette physique restants ; aucune validation.

@@ -11,6 +11,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US04A](implemented/US04A.md) | La Grande Diversité | Rapporté | V10.77 développement, tests 0d4744d ; audit Wi-Fi réel restant |
 | [US04A-CORR-01](approved/US04A-CORR-01.md) | Indices d'investigation déclaratifs et cohérents | IMPLEMENTED sur 30097522 (BROWSER), rebasage sur la cumulative et revue à faire | Lancée 14/12 ; BUG-019 ; [rapport](../collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md) |
 | [US04B](implemented/US04B.md) | Le Plaisir de Jouer | Rapporté | V10.79 ; US04G réorganise visuel |
+| [US04B-AMEL-01](backlog/US04B-AMEL-01.md) | L'essentiel en un regard | PROPOSED, à lancer | P1 proposée ; textes de jeu, sans retouche thème |
 | [US04C](implemented/US04C.md) | Le Prestige des Certificats | Rapporté | V10.75 ; physique restant |
 | [US04D](implemented/US04D.md) | Les Confrontations Légendaires | Rapporté | V10.77/79 ; sons différés |
 | [US04E](implemented/US04E.md) | Harmonisation narrative | Rapporté | V10.85 68 clés/672 textes rapportés |
