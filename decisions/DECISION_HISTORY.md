@@ -11,3 +11,6 @@ Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dos
 
 ## 13/12/2026 — Organisation opérationnelle des US
 Zied précise que le dépôt doit servir à préparer les US et échanger les consignes et les rapports sans copier-coller entre ChatGPT et Claude, puis reprendre via une conversation associée à un ou plusieurs IDs d'US. Les conversations peuvent être supprimées manuellement après passation durable. Cette orientation complète le protocole documentaire et ne donne pas de nouvelle autorisation applicative. Mise en œuvre documentaire : [WORKFLOW_US.md](../collaboration/WORKFLOW_US.md).
+
+## 14/12/2026 — Présentation des investigations (Zied)
+Après la présentation des témoignages (constat « Un seul des deux témoins dit vrai » / « Les deux disent vrai ou les deux se trompent »), Zied la juge conforme et demande de supprimer la question classique et le OUI/NON redondants lorsque le constat fournit déjà l'information, pour toutes les méthodes d'investigation (immersion, charge mentale). Illustrations originales, logique mathématique, déplacement et carnet strictement inchangés ; cadres et thème graphique non touchés pour l'instant (deuxième temps). Appliqué dans US04A-CORR-01 (commit applicatif local `9276db7`). Source : message de Zied à Claude, 14/12/2026 15 h 27.

@@ -9,7 +9,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US03B](implemented/US03B.md) | Pédagogie | Rapporté | Historique ; US04F plus récent |
 | [US04](implemented/US04.md) | Grande Évolution | Rapporté | V10.68 développement terminé selon H |
 | [US04A](implemented/US04A.md) | La Grande Diversité | Rapporté | V10.77 développement, tests 0d4744d ; audit Wi-Fi réel restant |
-| [US04A-CORR-01](approved/US04A-CORR-01.md) | Indices d'investigation déclaratifs et cohérents | Correction approuvée dans son objectif, prête à lancer | Prochaine cumulative ; BUG-019, audit statique 14/12 |
+| [US04A-CORR-01](approved/US04A-CORR-01.md) | Indices d'investigation déclaratifs et cohérents | IMPLEMENTED sur 30097522 (BROWSER), rebasage sur la cumulative et revue à faire | Lancée 14/12 ; BUG-019 ; [rapport](../collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md) |
 | [US04B](implemented/US04B.md) | Le Plaisir de Jouer | Rapporté | V10.79 ; US04G réorganise visuel |
 | [US04C](implemented/US04C.md) | Le Prestige des Certificats | Rapporté | V10.75 ; physique restant |
 | [US04D](implemented/US04D.md) | Les Confrontations Légendaires | Rapporté | V10.77/79 ; sons différés |
@@ -27,7 +27,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US-TECH-02](implemented/US-TECH-02.md) | API36 | Rapporté | V10.75 puis V10.88 |
 | [US-TECH-03](implemented/US-TECH-03.md) | Externalisation images / confidentialité Wi-Fi / TEST-PROD | Rapporté | V10.83/85 ; physique restant |
 | [US-EVENT-01](implemented/US-EVENT-01.md) | Événements dynamiques / Studio | Rapporté | V10.64 selon H ; recette DEV non faite |
-| [US-PAUSE-01-CORR-01](backlog/US-PAUSE-01-CORR-01.md) | Suspension continue Pause → parcours du numéro → fermeture | Correction proposée, à lancer | P0 proposé ; BUG-020, audit statique 14/12 |
+| [US-PAUSE-01-CORR-01](backlog/US-PAUSE-01-CORR-01.md) | Suspension continue Pause → parcours du numéro → fermeture | IMPLEMENTED sur 30097522 (BROWSER), rebasage et recette physique à faire | Lancée 14/12 ; BUG-020 ; [rapport](../collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md) |
 
 Les lots 1–3 US04F figurent dans US04F, les lots 6–9 US04A dans US04A et le registre anomalies. Les commandes CG ne sont pas renumérotées en US. Aucun dossier validated rempli sans preuve de validation correspondante.
 

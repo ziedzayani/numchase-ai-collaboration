@@ -5,6 +5,8 @@ Statut : APPROVED pour l'objectif de correction demandé par Zied ; critères d�
 Responsable : Claude gameplay, dans la session qui détient la dernière branche cumulative réelle, en coordination avec le responsable US04G. Un seul auteur des vues partagées à la fois. Revue indépendante PILOTE/VIGIE et ATELIER pour rendu. Version cible : prochaine livraison cumulative de correction ; numéro non réservé.
 Sources : [audit PILOTE](../../reviews/game-design/2026-12-14-US04A-CORR-01.md), cahier US04A d'origine et clôture V10.74, dossier maître V7, code GitHub privé lu à 30097522be07a44cfbca4c3c55299b672edda221, APK de contrôle V10.89 inspecté statiquement, capture physique de Zied 14/12/2026. La version exacte de la capture n'est pas identifiée.
 
+État au 14/12 (Claude) : lancée par Zied ; IMPLEMENTED sur 30097522, preuves BROWSER/SIMULATION, rebasage sur la cumulative réelle, recette physique et revues restantes — [rapport CLAUDE-20261214-CORR-01](../../collaboration/contributions/2026-12-14-CLAUDE-US04A-CORR-01-PAUSE-CORR-01.md). Décision de Zied (14/12, 15 h 27) : la preuve seule, sans question ni OUI/NON redondants, pour toutes les méthodes ; cadres et thème plus tard.
+
 ## Objectif
 Les messages interceptés et les preuves examinées doivent réellement se lire comme des indices recueillis, non comme un interrogatoire classique renommé. L'information mathématique, sa force, son coût et son instant restent exactement les mêmes. Conserver les cinq méthodes réellement développées (message, fouille, observation, témoignages, filature) et leurs différences d'expérience. Les huit pistes initiales de la Grande Diversité étaient des pistes à étudier, pas huit mécanismes à développer maintenant.
 
