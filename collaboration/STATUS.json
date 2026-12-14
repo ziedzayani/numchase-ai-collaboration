@@ -111,6 +111,15 @@
       "us": "US-PAUSE-01-CORR-01",
       "issue": "BUG-020",
       "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261214-US04B-AMEL-01",
+      "from": "PILOTE",
+      "to": "Claude gameplay / cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/backlog/US04B-AMEL-01.md",
+      "us": "US04B-AMEL-01",
+      "implementation_started": false
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
