@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "contributor": "PILOTE",
   "repository_visibility": "public",
   "scope": "documentation_only",
@@ -119,6 +119,15 @@
       "status": "OPEN",
       "reference": "user-stories/backlog/US04B-AMEL-01.md",
       "us": "US04B-AMEL-01",
+      "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261215-US05A-AMEL-01",
+      "from": "PILOTE",
+      "to": "Claude cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/backlog/US05A-AMEL-01.md",
+      "us": "US05A-AMEL-01",
       "implementation_started": false
     }
   ],
