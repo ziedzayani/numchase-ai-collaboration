@@ -26,3 +26,6 @@
 ## 2026-12-14 — BUG-020
 - Audit statique Git et APK : la suspension locale ne couvre pas le parcours du numéro depuis Pause ni sa fermeture.
 - US-PAUSE-01-CORR-01 proposée, recette et échange Claude ajoutés. Pas de correction ni de test physique exécuté ici.
+
+## 2026-12-14 — US04B-AMEL-01
+- Proposition PILOTE de simplification des textes de jeu, avec inventaire des faits obligatoires, exemples FR, contrôle sémantique et recette humaine. Cadres, thème, carnet, moteur et règles exclus. Aucun développement lancé.
