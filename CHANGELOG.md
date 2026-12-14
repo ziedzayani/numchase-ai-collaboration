@@ -34,3 +34,7 @@
 - Accusés de réception et rapport de réalisation (CLAUDE-20261214-CORR-01), matrice de couverture, demandes de revue VIGIE et ATELIER.
 - Statuts : les deux corrections IMPLEMENTED sur 30097522 (preuves navigateur/simulation), rebasage sur la cumulative réelle, APK et recette physique restants ; aucune validation.
 - Décision de Zied sur la présentation des investigations enregistrée. Aucun code, APK ni capture publié.
+
+## 2026-12-14 — Rapport Claude US04B-AMEL-01 (lot A)
+- Accusé de réception, rapport avec inventaire avant/après, réponse à la revue PILOTE des témoignages.
+- Lot A IMPLEMENTED sur 30097522 (navigateur/simulation) ; lot B, audit d'affichage, recette humaine, rebasage et APK restants ; aucune validation.

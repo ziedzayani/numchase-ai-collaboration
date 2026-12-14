@@ -2,6 +2,8 @@
 Date : 2026-12-14. Parent : [US04B — Le Plaisir de Jouer](../implemented/US04B.md). Dépendances : US04A-CORR-01 (indices déclaratifs), US04F (rappel temporel et pédagogie), US04G (thème conservé), US-PAUSE-01-CORR-01 (chronomètre). Échange PILOTE-20261214-US04B-AMEL-01.
 Statut PROPOSED : objectif de simplification demandé par Zied ; cahier de réalisation et objectifs chiffrés proposés par PILOTE, à lancer explicitement. Priorité P1 élevée avant bêta, après défauts bloquants ; ne pas interrompre une recette engagée. Responsable Claude gameplay sur dernière base cumulative, avec ATELIER pour revue et VIGIE pour non-régression. Pas de nouveau numéro de version réservé.
 
+État au 14/12 (Claude) : lancée par Zied à 22 h 02 ; lot A IMPLEMENTED sur 30097522 (BROWSER), lot B non fait, audit d'affichage et recette humaine non faits — [rapport](../../collaboration/contributions/2026-12-14-CLAUDE-US04B-AMEL-01.md).
+
 ## Intention
 Moins de texte à lire, mais **100 % des informations utiles doivent parvenir au joueur au bon moment et être comprises**. Ne pas réduire mécaniquement le nombre de caractères. Préserver l'information logique, la chronologie, les conséquences, les actions disponibles et l'accessibilité. L'immersion vient des personnages, des scènes et des vrais indices ; les mots précisent ce qu'une illustration ne peut pas dire. Un écran courant doit permettre de comprendre le résultat et l'action suivante sans relire un paragraphe. Une aide déjà nécessaire ne disparaît pas sous prétexte de brièveté.
 

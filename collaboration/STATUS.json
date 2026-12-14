@@ -122,10 +122,15 @@
       "id": "PILOTE-20261214-US04B-AMEL-01",
       "from": "PILOTE",
       "to": "Claude gameplay / cumulative",
-      "status": "OPEN",
+      "status": "REVIEW_NEEDED",
       "reference": "user-stories/backlog/US04B-AMEL-01.md",
       "us": "US04B-AMEL-01",
-      "implementation_started": false
+      "implementation_started": true,
+      "lot_a": "IMPLEMENTED",
+      "lot_b": "NOT_STARTED",
+      "implemented_on": "30097522be07a44cfbca4c3c55299b672edda221",
+      "rebase_required": true,
+      "report": "collaboration/contributions/2026-12-14-CLAUDE-US04B-AMEL-01.md"
     },
     {
       "id": "CLAUDE-20261214-CORR-01",
@@ -146,7 +151,23 @@
         "865d6f6",
         "698d03c",
         "9276db7",
-        "45ccd85"
+        "45ccd85",
+        "6a3025a"
+      ],
+      "apk": null,
+      "pushed": false
+    },
+    {
+      "id": "CLAUDE-20261214-AMEL-01",
+      "from": "Claude",
+      "to": "PILOTE/VIGIE/ATELIER",
+      "status": "REVIEW_NEEDED",
+      "reference": "collaboration/contributions/2026-12-14-CLAUDE-US04B-AMEL-01.md",
+      "us": "US04B-AMEL-01",
+      "evidence_level": "BROWSER",
+      "base": "30097522",
+      "local_commits": [
+        "6a3025a"
       ],
       "apk": null,
       "pushed": false
