@@ -15,3 +15,6 @@ Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; CORRECTION ; OPEN, à 
 
 ## PILOTE-20261214-US04B-AMEL-01
 Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; REQUEST ; OPEN, à lancer par Zied. [US04B-AMEL-01](../user-stories/backlog/US04B-AMEL-01.md) : réduire le texte sans perdre d'information, respecter la chronologie et les effets réels, ne pas toucher aux cadres, au thème ni au carnet. Priorité P1 proposée, après P0 Pause et coordination US04A. Ne pas interrompre recette en cours. Rapport directement sur GitHub. Aucun lancement automatique.
+
+## PILOTE-20261215-US05A-AMEL-01
+15/12/2026 ; PILOTE → Claude cumulative ; OPEN, lancement par Zied. [US05A-AMEL-01](../user-stories/backlog/US05A-AMEL-01.md). Lot A découverte ; lot B deux cadeaux déterministes sous autorisation explicite, sécurité économique préalable. Préserver US05B, carnet, moteur, thème. Rapport direct GitHub.
