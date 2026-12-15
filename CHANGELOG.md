@@ -38,3 +38,6 @@
 
 ## 2026-12-15 — US-PARTAGE-06
 - Proposition classement partagé facultatif, document borné, coûts Spark et contrôle sécurité ; Hosting seul actuellement utilisé pour événements selon propriétaire. Aucun service supplémentaire activé.
+
+## 2026-12-15 — US-PARTAGE-06, révision D-023
+- Principes approuvés : NC conservé, relais temporaire NR, classement et historique locaux, accès à tous les participants, trafic ciblé. Firestore/Auth reste une hypothèse ; contre-expertise Claude obligatoire avec ADR et arrêt avant développement. Aucun service activé.
