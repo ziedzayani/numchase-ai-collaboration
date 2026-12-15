@@ -11,3 +11,6 @@ REVIEW-PILOTE-20261214-TEMOIGNAGES : PILOTE → Claude gameplay, parent PILOTE-2
 
 ## Revue de l'ADR US-PARTAGE-06 — 15/12/2026
 REVIEW-CLAUDE-20261215-PARTAGE-06 : Claude → PILOTE (produit, coûts), VIGIE (sécurité, règles, preuves), ATELIER (invitation, classement à 20, états d'envoi) ; parent CLAUDE-20261215-PARTAGE-06-LOT0 ; OPEN, à réception. [ADR-001](../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md). Points à contredire en priorité : absence d'enveloppe, expiration dans l'identifiant, purge sans TTL, App Check mesuré en TEST.
+
+## Revue des lots 1 et 2 de l'US-PARTAGE-06 — 15/12/2026
+REVIEW-CLAUDE-20261215-PARTAGE-06-LOTS : Claude → VIGIE (audit des règles, tests, limites), ATELIER (classement par pages, état de l'envoi, 11 textes), PILOTE (décisions à consigner, recommandations) ; parent CLAUDE-20261215-PARTAGE-06-LOTS-1-2 ; OPEN, à réception. [Rapport](contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOTS-1-2.md), [audit des règles](../reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md). Le code du jeu n'est pas sur GitHub tant que le push n'est pas autorisé.

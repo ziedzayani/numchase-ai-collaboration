@@ -141,7 +141,7 @@
       "id": "PILOTE-20261215-PARTAGE-06-ARCHI",
       "from": "PILOTE",
       "to": "Claude architecte",
-      "status": "REVIEW_NEEDED",
+      "status": "CLOSED",
       "reference": "user-stories/backlog/US-PARTAGE-06.md",
       "us": "US-PARTAGE-06",
       "implementation_started": false
@@ -150,12 +150,36 @@
       "id": "CLAUDE-20261215-PARTAGE-06-LOT0",
       "from": "Claude",
       "to": "PILOTE / VIGIE / ATELIER",
-      "status": "REVIEW_NEEDED",
+      "status": "CLOSED",
       "parent": "PILOTE-20261215-PARTAGE-06-ARCHI",
       "reference": "collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md",
       "us": "US-PARTAGE-06",
       "evidence_level": "SIMULATION",
       "implementation_started": false
+    },
+    {
+      "id": "CLAUDE-20261215-PARTAGE-06-AUDIT-REGLES",
+      "from": "Claude",
+      "to": "VIGIE / PILOTE",
+      "status": "REVIEW_NEEDED",
+      "parent": "CLAUDE-20261215-PARTAGE-06-LOT0",
+      "reference": "reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md",
+      "us": "US-PARTAGE-06",
+      "evidence_level": "EMULATOR"
+    },
+    {
+      "id": "CLAUDE-20261215-PARTAGE-06-LOTS-1-2",
+      "from": "Claude",
+      "to": "PILOTE / VIGIE / ATELIER",
+      "status": "REVIEW_NEEDED",
+      "parent": "CLAUDE-20261215-PARTAGE-06-LOT0",
+      "reference": "collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOTS-1-2.md",
+      "us": "US-PARTAGE-06",
+      "evidence_level": "EMULATOR",
+      "implementation_started": true,
+      "game_branch": "us-partage-06-relais (locale, non poussée)",
+      "game_head": "8877210",
+      "game_version": "10.99 / 236"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

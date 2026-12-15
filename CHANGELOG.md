@@ -44,3 +44,6 @@
 
 ## 2026-12-15 — US-PARTAGE-06, lot 0 (Claude)
 - ADR-001 déposé : six candidats comparés, alternative recommandée (Firestore sans enveloppe, REST natif), poids d'APK mesurés, protocole simulé, 12 décisions à arbitrer. Règles non exécutées en émulateur. Aucun service activé, aucun dépôt du jeu modifié.
+
+## 2026-12-15 — US-PARTAGE-06, lots 1 et 2 (Claude)
+- Audit contradictoire des règles Firestore (faille signalée par PILOTE corrigée), exécuté en émulateur. Rapport des lots 1 et 2, révision § 13 de l'ADR-001. Code du jeu en branche locale, non poussé. Aucun service réel.
