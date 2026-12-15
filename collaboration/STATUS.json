@@ -129,6 +129,28 @@
       "reference": "user-stories/backlog/US05A-AMEL-01.md",
       "us": "US05A-AMEL-01",
       "implementation_started": false
+    },
+    {
+      "id": "CLAUDE-20261215-PRESTIGE-CHAPEAUX",
+      "from": "Claude",
+      "to": "PILOTE, ATELIER, VIGIE",
+      "status": "REVIEW_NEEDED",
+      "reference": "collaboration/contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md",
+      "us": "US04C-AMEL-01",
+      "parent": "PILOTE-20261215-PRESTIGE-CHAPEAUX",
+      "implementation_started": true,
+      "game_branch": "us-04c-amel-01-prestige-chapeaux",
+      "game_head": "553ceb8",
+      "game_base": "ced7be7",
+      "pushed": false,
+      "version_assigned": false,
+      "evidence_level": "BROWSER_HEADLESS",
+      "tests": {
+        "full_suite": "8790/0",
+        "block": "32/0"
+      },
+      "physical": "NOT_VERIFIED",
+      "human": "NOT_VERIFIED"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
