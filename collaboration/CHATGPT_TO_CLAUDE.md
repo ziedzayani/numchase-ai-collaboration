@@ -18,3 +18,6 @@ Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; REQUEST ; OPEN, à lan
 
 ## PILOTE-20261215-US05A-AMEL-01
 15/12/2026 ; PILOTE → Claude cumulative ; OPEN, lancement par Zied. [US05A-AMEL-01](../user-stories/backlog/US05A-AMEL-01.md). Lot A découverte ; lot B deux cadeaux déterministes sous autorisation explicite, sécurité économique préalable. Préserver US05B, carnet, moteur, thème. Rapport direct GitHub.
+
+## PILOTE-20261215-PROGRESSION
+Proposition US04G-CORR-01 : [fiche](../user-stories/backlog/US04G-CORR-01.md) ; [revue V10.93](../reviews/game-design/2026-12-15-V10.93-PROGRESSION.md). À lancer par Zied, coordonner correction de sauvegarde AC03 US05A-AMEL-01 et lot B US04B-AMEL-01 restant à confirmer. Aucun développement automatique ni nouveau build autorisé ici.
