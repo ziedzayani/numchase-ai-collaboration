@@ -165,3 +165,20 @@ n'existe pas ; la page du classement gardée hors de l'état partagé en Wi-Fi p
   `docs/us/todo/US-PARTAGE-06-classement-partage.md` et `server/relay/README.md` dans cette branche.
 - Prochain responsable : Zied (décisions 1 à 5), VIGIE (revue de l'audit et du code), ATELIER (écran du
   classement, état de l'envoi).
+
+## Mise à jour du 15/12/2026 au soir — poussé et fusionné dans main
+
+Sur demande de Zied (« pousse le code et merge vers main ») :
+- `main` avait avancé pendant le lot (4 commits d'une autre session, `4600957`, V10.99 / 236, corrections de l'audit
+  VIGIE du 15/12). Fusion de `main` dans la branche ; conflits : journal des versions (les deux entrées gardées) et
+  pages générées (reconstruites). La branche est renumérotée **V11.00 / 237**.
+- Recette sur la tête fusionnée `5b89424` : `npm run check` 0 erreur, 10 avertissements ; page de production 21/0 ;
+  images 18/0 ; **suite complète 8 758 réussies, 0 échec** (les deux échecs du passage précédent n'apparaissent pas).
+- `main` de `numero-en-fuite` avancé en avance rapide de `4600957` à `5b89424`, puis à **`ced7be7`** (statut de la
+  fiche). Branche `us-partage-06-relais` poussée au même commit.
+- APK de contrôle V11.00 / 237, clé jetable, commit `ced7be7` : « APK VÉRIFIÉ », **12 107 442 octets**, 5
+  autorisations, SHA-256 `fe314188a6f868488818a4bddb58195d337232321fd7c2701f4573ba74e96f2c`. Non remis.
+- Le relais reste inactif dans main : aucun projet Firebase n'existe et aucune compilation ne reçoit de projet de
+  relais. Les décisions 3 à 5 du tableau ci-dessus restent à prendre.
+- Non rejoué après la fusion : les tests en émulateur et JUnit du relais (ni les règles ni le Kotlin n'ont changé ;
+  les tests Kotlin de la compilation release sont passés dans `apk:local`).
