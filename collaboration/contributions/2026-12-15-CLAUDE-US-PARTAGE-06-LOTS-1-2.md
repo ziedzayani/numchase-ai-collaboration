@@ -79,7 +79,7 @@ Zied, dans la conversation Claude du 15/12/2026 (à consigner par PILOTE dans le
 | Blocs `US-PARTAGE-06` de la suite du jeu (relais simulé ; option « Même enquête pour tous ») | BROWSER | 82 vérifications, 0 échec (42 + 40) |
 | Suite complète du jeu, 1er passage (avant le dernier correctif) | BROWSER | 8 717 réussies, **1 échec** : voir « Anomalies » |
 | Suite complète du jeu, 2e passage, commit `8877210` (lots 1 et 2, avant l'option) | BROWSER | **8 718 réussies, 0 échec** |
-| Suite complète du jeu, 3e passage, tête `a9f2cec` (avec l'option) | BROWSER | en cours au moment de ce dépôt ; résultat ajouté par un commit suivant |
+| Suite complète du jeu, 3e passage, tête `a9f2cec` (avec l'option) | BROWSER | **8 756 réussies, 2 échecs**, hors du défi : voir « Anomalies » |
 | `npm run check` (types, fichiers générés, ESLint, Prettier) | STATIC | 0 erreur, 10 avertissements (aucun ajouté) |
 | `npm run apk:local` (APK de contrôle, clé jetable) | compilation | « APK VÉRIFIÉ », voir ci-dessous |
 
@@ -108,6 +108,17 @@ Ce que couvrent les demandes de Zied :
 L'APK de contrôle n'est pas remis : clé jetable, il ne doit pas être installé par-dessus une version.
 
 ## Anomalies et limites
+
+- **Deux échecs au 3e passage de la suite (tête `a9f2cec`), non reproduits** :
+  - `US 04A lots 6-7 : Course et Points — chaque joueur a sa proposition au même tour de table…` (bloc
+    `US-04A-LOT67`) ;
+  - `US-TECH-03 Wi-Fi : champ inconnu dans une structure imbriquée jamais envoyé (restes : « zz6cp,zz6cp »…)`
+    (bloc `US-TECH-03-WIFI`).
+  Les deux blocs, rejoués seuls trois fois chacun sur le même code, passent (21/0 et 22/0 à chaque fois). Ils
+  passaient aussi aux deux passages précédents. Ce sont des tests du Wi-Fi simulé ; le premier touche une zone déjà
+  suivie comme intermittente (O-010). Mes changements ne modifient ni l'état envoyé en Wi-Fi ni `NET_PROTOCOL`
+  (`friendPrefs` est une préférence locale, jamais envoyée). Je n'ai pas de preuve que ces échecs sont sans lien
+  avec la branche : **je ne déclare donc pas la suite verte sur la tête finale**. À faire rejouer par VIGIE.
 
 - **Régression trouvée par la suite complète, corrigée** : mon premier code numérotait « Ami 1 » une réponse sans
   prénom que le jeu nommait « Ami 2 » (test `US-PARTAGE-03`). La numérotation d'origine est rétablie ; le 2e
