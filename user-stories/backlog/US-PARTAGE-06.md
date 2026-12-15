@@ -87,3 +87,6 @@ AC07 — Moteur comparé à graines/actions fixes, carnet pixels/HTML/styles/int
 ## 9. Gouvernance et arbitrages
 
 Approuvé : NC inchangé, relais temporaire équivalent NR, stockage et calcul locaux, tous les participants consultent le classement, appels ciblés, jeu hors ligne et mode manuel conservés. Hypothèses à challenger : Firestore/Auth anonyme, REST Kotlin vs SDK, accès invitation/membres, un document vs plusieurs, projet isolé, 20 joueurs, 7 jours, purge avant 30 jours, cache 60 s, absence de notifications push. Aucun service réel activé, aucun budget engagé. US05 gelée. Le lancement du lot 0 autorise une étude et des prototypes jetables locaux, pas le développement produit, ni un push applicatif, CI distante, Firebase réel, Blaze, nouvelle clé/signature, publication ou installation écrasant version personnelle. Zied arbitre après rapport de Claude. PILOTE : référentiel de secours consulté, plugin natif indisponible.
+
+## 10. Rapports liés
+- 15/12/2026 — lot 0, Claude : [ADR-001](../../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md) et [rapport CLAUDE-20261215-PARTAGE-06-LOT0](../../collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md). Proposition non arbitrée ; la fiche ci-dessus reste la spécification.

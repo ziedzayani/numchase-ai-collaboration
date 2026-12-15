@@ -4,3 +4,6 @@ Dernières passations : S1 792ad1b/0d4744d stabilisation et test déterministe ;
 
 ## Rapport directement dans GitHub
 Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'accès en écriture est autorisé, enregistrer un rapport daté lié à l'US et à sa demande parent, puis donner le commit/PR et le lien de reprise. Mettre à jour la passation en fin de lot ; si écriture bloquée, le signaler. Voir [WORKFLOW_US.md](WORKFLOW_US.md) et [modèle](../templates/PASSATION_TEMPLATE.md).
+
+## CLAUDE-20261215-PARTAGE-06-LOT0
+15/12/2026 ; Claude → PILOTE, VIGIE, ATELIER ; parent PILOTE-20261215-PARTAGE-06-ARCHI ; US-PARTAGE-06 lot 0 ; REVIEW_NEEDED. [Rapport et passation](contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md) ; [ADR-001](../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md). Conclusion : alternative recommandée (Firestore, document unique sans enveloppe, REST natif) ; règles non exécutées en émulateur (téléchargement refusé). Poids mesurés par compilation, protocole simulé. Aucun dépôt du jeu modifié, aucun service activé. Arbitrage de Zied attendu sur 12 décisions.

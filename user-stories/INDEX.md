@@ -32,7 +32,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US-EVENT-01](implemented/US-EVENT-01.md) | Événements dynamiques / Studio | Rapporté | V10.64 selon H ; recette DEV non faite |
 | [US-PAUSE-01-CORR-01](backlog/US-PAUSE-01-CORR-01.md) | Suspension continue Pause → parcours du numéro → fermeture | Présente V10.93, non validée | BUG-020, contrôle statique 15/12 |
 
-| [US-PARTAGE-06](backlog/US-PARTAGE-06.md) | Défie un ami — relais temporaire et classement local partagé | Objectif approuvé, architecture à challenger | D-023 ; lot 0 avant arbitrage, développement non autorisé |
+| [US-PARTAGE-06](backlog/US-PARTAGE-06.md) | Défie un ami — relais temporaire et classement local partagé | Objectif approuvé, architecture à challenger | D-023 ; lot 0 livré le 15/12 ([ADR-001](../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md), [rapport](../collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md)), arbitrage attendu, développement non autorisé |
 
 Les lots 1–3 US04F figurent dans US04F, les lots 6–9 US04A dans US04A et le registre anomalies. Les commandes CG ne sont pas renumérotées en US. Aucun dossier validated rempli sans preuve de validation correspondante.
 

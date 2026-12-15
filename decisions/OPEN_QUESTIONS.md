@@ -16,5 +16,6 @@
 | O-013 | Push applicatif | autorisation actuelle ne vise que référentiel ; push de session2 et release restent séparément soumis à accord | propriétaire |
 | O-014 | Plugins | Skills natifs personnels en échec, secours fichier opérationnel comme méthode ; cause non confirmée | PILOTE |
 | O-015 | Économie | simulations anciennes vs recalcul B, optimiste complet non joint, frais 15+5 hypothétiques, SKU à vérifier ; aucun revenu observé | PILOTE |
+| O-017 | Relais Défie un ami | ADR-001 (Claude, 15/12) : 12 décisions à arbitrer ; règles Firestore non exécutées, émulateur inaccessible en session | propriétaire/PILOTE/VIGIE |
 | O-016 | Confort tactile | prototype 4 appuis 3,3 s machine, 36 px pastilles et 32/37 px historiques ; humains à tester avant validation | VIGIE |
 Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dossier maître V7 (12/12/2026, avant V10.80), notamment registres V6/V7 et prompts ; R = rapports Claude transmis le 13/12/2026 dans PILOTE ; D = décisions explicites dans les échanges avec le propriétaire. Voir collaboration/contributions/2026-12-13-PILOTE.md. Les rapports ne sont pas des tests reproduits.
