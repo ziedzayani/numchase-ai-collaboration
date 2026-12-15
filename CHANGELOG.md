@@ -41,3 +41,6 @@
 
 ## 2026-12-15 — US-PARTAGE-06, révision D-023
 - Principes approuvés : NC conservé, relais temporaire NR, classement et historique locaux, accès à tous les participants, trafic ciblé. Firestore/Auth reste une hypothèse ; contre-expertise Claude obligatoire avec ADR et arrêt avant développement. Aucun service activé.
+
+## 2026-12-15 — US-PARTAGE-06, lot 0 (Claude)
+- ADR-001 déposé : six candidats comparés, alternative recommandée (Firestore sans enveloppe, REST natif), poids d'APK mesurés, protocole simulé, 12 décisions à arbitrer. Règles non exécutées en émulateur. Aucun service activé, aucun dépôt du jeu modifié.

@@ -20,6 +20,13 @@
       "scope": "US04A static only",
       "date": "2026-12-14",
       "physical_capture_version_confirmed": false
+    },
+    "source_review_partage06": {
+      "observed_ref": "6fa5bead3177add3e3d93128bdf3c291d0155f59",
+      "scope": "US-PARTAGE-06 lot 0, lecture seule",
+      "date": "2026-12-15",
+      "version": "10.98",
+      "version_code": 235
     }
   },
   "sessions": [
@@ -128,6 +135,26 @@
       "status": "OPEN",
       "reference": "user-stories/backlog/US05A-AMEL-01.md",
       "us": "US05A-AMEL-01",
+      "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261215-PARTAGE-06-ARCHI",
+      "from": "PILOTE",
+      "to": "Claude architecte",
+      "status": "REVIEW_NEEDED",
+      "reference": "user-stories/backlog/US-PARTAGE-06.md",
+      "us": "US-PARTAGE-06",
+      "implementation_started": false
+    },
+    {
+      "id": "CLAUDE-20261215-PARTAGE-06-LOT0",
+      "from": "Claude",
+      "to": "PILOTE / VIGIE / ATELIER",
+      "status": "REVIEW_NEEDED",
+      "parent": "PILOTE-20261215-PARTAGE-06-ARCHI",
+      "reference": "collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md",
+      "us": "US-PARTAGE-06",
+      "evidence_level": "SIMULATION",
       "implementation_started": false
     }
   ],
