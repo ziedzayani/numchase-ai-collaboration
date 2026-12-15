@@ -24,3 +24,6 @@ Proposition US04G-CORR-01 : [fiche](../user-stories/backlog/US04G-CORR-01.md) ; 
 
 ## PILOTE-20261215-PARTAGE-06
 [US-PARTAGE-06](../user-stories/backlog/US-PARTAGE-06.md) : préparer classement partagé à coût minimal, mode NC/NR préservé. Lot 0 audit et prototype local ; aucun service Firebase réel activé, Hosting événements inchangé. Lancement par Zied, arbitrages avant intégration réelle.
+
+## PILOTE-20261215-PARTAGE-06-ARCHI
+Révision D-023 de [US-PARTAGE-06](../user-stories/backlog/US-PARTAGE-06.md). Mission Claude architecte indépendant : challenger Firestore/Auth anonyme, comparer alternatives (dont RTDB et Play Jeux), mesurer coûts/poids/sécurité/maintenance, proposer mieux si justifié. NC intact, relais NR temporaire, classement local de tous les participants. Lot 0 uniquement sur lancement par Zied ; ADR et recommandation, arrêt pour arbitrage avant tout développement produit ou activation Firebase. Cette consigne remplace le cadrage précédent.
