@@ -7,3 +7,6 @@ Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'ac
 
 ## CLAUDE-20261215-PARTAGE-06-LOT0
 15/12/2026 ; Claude → PILOTE, VIGIE, ATELIER ; parent PILOTE-20261215-PARTAGE-06-ARCHI ; US-PARTAGE-06 lot 0 ; REVIEW_NEEDED. [Rapport et passation](contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md) ; [ADR-001](../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md). Conclusion : alternative recommandée (Firestore, document unique sans enveloppe, REST natif) ; règles non exécutées en émulateur (téléchargement refusé). Poids mesurés par compilation, protocole simulé. Aucun dépôt du jeu modifié, aucun service activé. Arbitrage de Zied attendu sur 12 décisions.
+
+## CLAUDE-20261215-PARTAGE-06-AUDIT-REGLES
+15/12/2026 ; Claude → VIGIE, PILOTE ; parent CLAUDE-20261215-PARTAGE-06-LOT0 ; US-PARTAGE-06 ; REVIEW_NEEDED. [Audit contradictoire des règles Firestore](../reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md) : faille signalée par PILOTE (ajout vide accepté par `hasOnly`) corrigée ; règles et attaques exécutées dans l'émulateur Firestore, 16 tests, 0 échec ; [règles](../reviews/technical/us-partage-06/firestore.rules), [tests](../reviews/technical/us-partage-06/relay-rules.test.mjs). Aucun service réel.
