@@ -5,9 +5,9 @@
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
-    "main_reported": "b1babf6",
-    "version_reported": "10.91",
-    "version_code": 228,
+    "main_reported": "8da1a8a",
+    "version_reported": "10.92",
+    "version_code": 229,
     "cumulative_candidate": {
       "version": "10.90",
       "version_code": 227,
@@ -148,7 +148,9 @@
       "implementation_started": true,
       "gifts_authorized_by_owner": true,
       "implemented_on": "b1babf6",
-      "report": "collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md"
+      "report": "collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md",
+      "pushed": true,
+      "main": "8da1a8afebc2cf3e6cf1591aea1bf67f48043237"
     },
     {
       "id": "CLAUDE-20261214-CORR-01",
@@ -210,7 +212,8 @@
         "89d8ef6"
       ],
       "apk": null,
-      "pushed": false
+      "pushed": true,
+      "main": "8da1a8afebc2cf3e6cf1591aea1bf67f48043237"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
