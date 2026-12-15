@@ -25,3 +25,4 @@ Date de consolidation 13/12/2026 ; dates d'origine souvent inconnues (H antérie
 |D-020|Signature|Ne pas écraser/désinstaller version personnelle, préserver clé permanente|Conserver données|C,D|APPROVED|Android|
 |D-021|Questionnaire|Règles tours/chronos/score existantes ; aucune hausse difficulté pour vendre|Équité|H,D|APPROVED|US05|
 |D-022|US04D|Répliques/animations élites d'après faits publics ; arrestation prouvée distincte dossier|Immersion sans fuite|H V6/V7|APPROVED|V10.77+|
+|D-023|Défie un ami|NC conservé ; relais temporaire automatique des résultats équivalents NR ; classement calculé et conservé localement sur chaque téléphone ; tous les participants y accèdent ; aucun trafic relais hors usage concerné ; mode manuel préservé. Firestore/Auth hypothèse à challenger par Claude avant développement, aucune activation autorisée.|Simplicité, confidentialité, coûts, jeu autonome|D 15/12/2026|APPROVED (principes uniquement)|US-PARTAGE-06, lot 0 avant arbitrage|
