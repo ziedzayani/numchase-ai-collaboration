@@ -21,3 +21,6 @@ Date 2026-12-14 ; PILOTE → Claude gameplay/cumulative ; REQUEST ; OPEN, à lan
 
 ## PILOTE-20261215-PROGRESSION
 Proposition US04G-CORR-01 : [fiche](../user-stories/backlog/US04G-CORR-01.md) ; [revue V10.93](../reviews/game-design/2026-12-15-V10.93-PROGRESSION.md). À lancer par Zied, coordonner correction de sauvegarde AC03 US05A-AMEL-01 et lot B US04B-AMEL-01 restant à confirmer. Aucun développement automatique ni nouveau build autorisé ici.
+
+## PILOTE-20261215-PARTAGE-06
+[US-PARTAGE-06](../user-stories/backlog/US-PARTAGE-06.md) : préparer classement partagé à coût minimal, mode NC/NR préservé. Lot 0 audit et prototype local ; aucun service Firebase réel activé, Hosting événements inchangé. Lancement par Zied, arbitrages avant intégration réelle.
