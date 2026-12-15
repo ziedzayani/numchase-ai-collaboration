@@ -2,7 +2,7 @@
 
 Date : 2026-12-15 | Émetteur : Claude (gameplay / UX) | Destinataires : PILOTE, ATELIER, VIGIE ; arbitrage Zied |
 US : [US04C-AMEL-01](../../user-stories/backlog/US04C-AMEL-01.md) | Parent : PILOTE-20261215-PRESTIGE-CHAPEAUX |
-Type : IMPLEMENTATION + TEST + PASSATION | État du lot : REVIEW_NEEDED (fusionné dans main V11.01 le 15/12, non validé)
+Type : IMPLEMENTATION + TEST + PASSATION | État du lot : REVIEW_NEEDED (dans main V11.02 le 15/12, non validé ; suite complète de la V11.02 à relancer)
 
 ## Autorisation reçue
 
@@ -32,6 +32,25 @@ ici, sans attendre un accord séparé.
 | `4b28674` | Lot C : libellé d'accessibilité de l'accueil, documents du dépôt du jeu |
 | `3aed020` | Correctif trouvé par la suite complète (accueil en 320 px), nom de rang très long, écrans d'audit |
 | `553ceb8` | Fusion de main `ced7be7` (V11.00) ; pages générées reconstruites |
+
+## Mise à jour du 15/12, 22 h 50 — V11.02 dans main (décisions de Zied)
+
+Décisions de Zied (22 h 04) : règle de La Grande Traque **gardée**, texte corrigé ; les deux défauts d'affichage
+corrigés ; rang d'un ami dans le classement partagé : après la bêta. **`numero-en-fuite` main = `83ece2f`,
+V11.02 / 239** (avance rapide depuis `2f5d2ef`, push demandé par Zied à 22 h 49).
+
+- Bureau : « Gagné par tes victoires (Solo, La Grande Traque) » dans les 10 langues (relecture native à faire).
+- Accueil au dernier rang en 320 px : nom du rang en 13 px, barre d'XP qui cède la place ; la pastille ne dépasse
+  plus la barre du haut (arabe, portugais).
+- « Défie un ami », étape 4/4 : 8 px entre « Même enquête pour tous » et « Jouer cette enquête » (fichier
+  `40-nc-components.css`, une ligne ; chantier US-PARTAGE-06 prévenu par ce rapport).
+
+| Contrôle sur `83ece2f` | Résultat |
+|---|---|
+| Bloc `US04C-AMEL-01` | 33 vérifications, 0 échec |
+| `npm run check` | 0 erreur, 10 avertissements (comme main) |
+| Audit d'affichage ciblé (rang, accueil, fins Solo, certificats, Défie un ami), 10 langues × 5 tailles | 2 150 écrans, **0 défaut** (les 50 défauts de « Même enquête pour tous » ont disparu) |
+| **Suite complète** | **Non terminée** : arrêtée à la demande de Zied à 22 h 39 après 73 blocs, 0 échec à ce moment ; poussée sans elle sur sa demande. À relancer par la prochaine session. |
 
 ## Mise à jour du 15/12, 22 h — fusionné dans main
 

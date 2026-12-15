@@ -140,21 +140,23 @@
       "parent": "PILOTE-20261215-PRESTIGE-CHAPEAUX",
       "implementation_started": true,
       "game_branch": "us-04c-amel-01-prestige-chapeaux",
-      "game_head": "2f5d2ef",
+      "game_head": "83ece2f",
       "game_base": "ced7be7",
       "pushed": true,
       "version_assigned": true,
       "evidence_level": "BROWSER_HEADLESS",
       "tests": {
-        "full_suite": "8790/0 sur 2f5d2ef",
-        "block": "32/0"
+        "full_suite": "8790/0 sur 2f5d2ef (V11.01) ; V11.02 non terminée (arrêtée par Zied)",
+        "block": "33/0 sur 83ece2f",
+        "layout_audit_targeted": "2150/0 sur 83ece2f"
       },
       "physical": "NOT_VERIFIED",
       "human": "NOT_VERIFIED",
       "merged_in_main": true,
-      "version": "11.01",
-      "version_code": 238,
-      "owner_authorization": "Zied 2026-12-15 21:11"
+      "version": "11.02",
+      "version_code": 239,
+      "owner_authorization": "Zied 2026-12-15 21:11",
+      "decisions": "GT compte (texte corrigé) ; rang ami après la bêta"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

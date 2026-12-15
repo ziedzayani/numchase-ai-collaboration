@@ -12,7 +12,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US04A-CORR-01](approved/US04A-CORR-01.md) | Indices d'investigation déclaratifs et cohérents | Présente V10.93, non validée | Contrôle statique 15/12, BUG-019 |
 | [US04B](implemented/US04B.md) | Le Plaisir de Jouer | Rapporté | V10.79 ; US04G réorganise visuel |
 | [US04B-AMEL-01](backlog/US04B-AMEL-01.md) | L'essentiel en un regard | Lot A présent V10.93, lot B non confirmé | Contrôle statique ; recette restante |
-| [US04C-AMEL-01](backlog/US04C-AMEL-01.md) | Prestige des huit chapeaux | IMPLEMENTED et TESTED (navigateur) rapportés par Claude le 15/12 ; dans main `2f5d2ef`, V11.01 / 238, sur accord de Zied ; revue attendue, non validé | [Rapport](../collaboration/contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md) ; téléphone et joueurs non vérifiés |
+| [US04C-AMEL-01](backlog/US04C-AMEL-01.md) | Prestige des huit chapeaux | IMPLEMENTED et TESTED (navigateur) rapportés par Claude le 15/12 ; dans main `83ece2f`, V11.02 / 239 (suite complète de la V11.02 à relancer), sur accord de Zied ; revue attendue, non validé | [Rapport](../collaboration/contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md) ; téléphone et joueurs non vérifiés |
 | [US04C](implemented/US04C.md) | Le Prestige des Certificats | Rapporté | V10.75 ; physique restant |
 | [US04D](implemented/US04D.md) | Les Confrontations Légendaires | Rapporté | V10.77/79 ; sons différés |
 | [US04E](implemented/US04E.md) | Harmonisation narrative | Rapporté | V10.85 68 clés/672 textes rapportés |
