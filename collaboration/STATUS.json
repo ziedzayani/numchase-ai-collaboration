@@ -5,9 +5,9 @@
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
-    "main_reported": "acc8e10",
-    "version_reported": "10.95",
-    "version_code": 232,
+    "main_reported": "d795935",
+    "version_reported": "10.98",
+    "version_code": 235,
     "cumulative_candidate": {
       "version": "10.90",
       "version_code": 227,
@@ -237,6 +237,31 @@
       "apk": null,
       "pushed": true,
       "main": "acc8e100992f85f6d86850e82163d852383103f9"
+    },
+    {
+      "id": "CLAUDE-20261215-VERIF-MAIN-V1098",
+      "from": "Claude",
+      "to": "PILOTE/VIGIE/ATELIER",
+      "status": "REVIEW_NEEDED",
+      "reference": "collaboration/CLAUDE_TO_CHATGPT.md#claude-20261215-verif-main-v1098",
+      "us": [
+        "US04G-CORR-01",
+        "US04F"
+      ],
+      "parent": "CLAUDE-20261215-PUSH-US04G-CORR",
+      "evidence_level": "BROWSER",
+      "base": "6fa5bea",
+      "local_commits": [
+        "d795935"
+      ],
+      "apk": null,
+      "pushed": true,
+      "main": "d795935e0e3ca5c570b09f5f0846082b780fb592",
+      "tests": {
+        "suite": "8677/0",
+        "layout_audit": "26650 écrans, 0 problème",
+        "carnet": "128/128 identiques"
+      }
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
