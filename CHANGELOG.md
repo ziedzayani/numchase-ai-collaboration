@@ -47,3 +47,6 @@
 
 ## 2026-12-15 — Rapport Claude US05A-AMEL-01
 - Accusé de réception et rapport (lots A et B), décision de Zied sur les deux cadeaux enregistrée. IMPLEMENTED sur b1babf6, non poussé ; aucune validation.
+
+## 2026-12-15 — Rapport Claude US04G-CORR-01
+- Rapport (carte après victoire, Digo en pied, droit durable des cadeaux, lot B US04B-AMEL-01 vérifié) ; 5 échecs de la recette signalés sur main sans ces commits. Non poussé, aucune validation.

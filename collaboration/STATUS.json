@@ -5,9 +5,9 @@
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
-    "main_reported": "8da1a8a",
-    "version_reported": "10.92",
-    "version_code": 229,
+    "main_reported": "309cdc3",
+    "version_reported": "10.95",
+    "version_code": 232,
     "cumulative_candidate": {
       "version": "10.90",
       "version_code": 227,
@@ -214,6 +214,28 @@
       "apk": null,
       "pushed": true,
       "main": "8da1a8afebc2cf3e6cf1591aea1bf67f48043237"
+    },
+    {
+      "id": "CLAUDE-20261215-US04G-CORR-01",
+      "from": "Claude",
+      "to": "PILOTE/VIGIE/ATELIER",
+      "status": "REVIEW_NEEDED",
+      "reference": "collaboration/contributions/2026-12-15-CLAUDE-US04G-CORR-01.md",
+      "us": [
+        "US04G-CORR-01",
+        "US05A-AMEL-01",
+        "US04B-AMEL-01"
+      ],
+      "parent": "PILOTE-20261215-PROGRESSION",
+      "evidence_level": "BROWSER",
+      "base": "309cdc3",
+      "local_commits": [
+        "de0aac8",
+        "68ebb3d",
+        "acc8e10"
+      ],
+      "apk": null,
+      "pushed": false
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

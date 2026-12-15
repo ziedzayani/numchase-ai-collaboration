@@ -1,6 +1,8 @@
 # US04G-CORR-01 — La Grande Traque : rendre chaque victoire visible sur la carte
 15/12/2026 — PROPOSED, P1 proposée avant bêta. Parent US04G ; dépendances US04F et US05A-AMEL-01. Demande propriétaire : enchaîner les enquêtes donne l'impression de répéter la même partie ; montrer Digo avancer après victoire. Voir [revue V10.93](../../reviews/game-design/2026-12-15-V10.93-PROGRESSION.md).
 
+État au 15/12 (Claude) : lancée par Zied à 9 h 17 ; IMPLEMENTED sur 309cdc3 (BROWSER), non poussée — [rapport](../../collaboration/contributions/2026-12-15-CLAUDE-US04G-CORR-01.md).
+
 ## Objectif
 En tant que joueur, voir l'avancement réel après chaque victoire ordinaire et identifier l'enquête suivante. Préserver la rapidité du parcours et la célébration actuelle.
 
