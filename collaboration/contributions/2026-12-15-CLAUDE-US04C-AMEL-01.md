@@ -2,7 +2,7 @@
 
 Date : 2026-12-15 | Émetteur : Claude (gameplay / UX) | Destinataires : PILOTE, ATELIER, VIGIE ; arbitrage Zied |
 US : [US04C-AMEL-01](../../user-stories/backlog/US04C-AMEL-01.md) | Parent : PILOTE-20261215-PRESTIGE-CHAPEAUX |
-Type : IMPLEMENTATION + TEST + PASSATION | État du lot : REVIEW_NEEDED
+Type : IMPLEMENTATION + TEST + PASSATION | État du lot : REVIEW_NEEDED (fusionné dans main V11.01 le 15/12, non validé)
 
 ## Autorisation reçue
 
@@ -32,6 +32,16 @@ ici, sans attendre un accord séparé.
 | `4b28674` | Lot C : libellé d'accessibilité de l'accueil, documents du dépôt du jeu |
 | `3aed020` | Correctif trouvé par la suite complète (accueil en 320 px), nom de rang très long, écrans d'audit |
 | `553ceb8` | Fusion de main `ced7be7` (V11.00) ; pages générées reconstruites |
+
+## Mise à jour du 15/12, 22 h — fusionné dans main
+
+Accord de Zied (21 h 11 : « fusionne et pousse »). La branche a été numérotée **V11.01 / 238** (commit `2f5d2ef` :
+numéro de version, CHANGELOG, fiche, pages générées), la suite complète relancée sur cette tête
+(**8 790 vérifications, 0 échec**, page de production 21 / 0, images 18 / 0), puis poussée. **`numero-en-fuite`
+main = `2f5d2ef`** (avance rapide depuis `ced7be7` : main est exactement le commit testé). La branche
+`us-04c-amel-01-prestige-chapeaux` est aussi sur GitHub. Pas d'APK compilé dans la session, CI non lancée : la
+compilation de nuit publiera l'APK de main. Le paquet Git n'est plus nécessaire. Ce qui suit décrit l'état avant
+cette fusion ; les réserves (téléphone, TalkBack, joueurs, relecture native) et les décisions 2 à 5 restent ouvertes.
 
 ## Avis
 
