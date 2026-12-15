@@ -41,3 +41,6 @@
 
 ## 2026-12-15 — US-PARTAGE-06, révision D-023
 - Principes approuvés : NC conservé, relais temporaire NR, classement et historique locaux, accès à tous les participants, trafic ciblé. Firestore/Auth reste une hypothèse ; contre-expertise Claude obligatoire avec ADR et arrêt avant développement. Aucun service activé.
+
+## 2026-12-15 — US04C-AMEL-01
+- Nouvelle fiche : prestige des huit grades, encouragements fondés sur conditions cumulées, rang historique du certificat, visibilité contextualisée ; seuils et économie inchangés. Audit statique 729ca6a ; aucun développement effectué.
