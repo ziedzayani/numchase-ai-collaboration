@@ -1,0 +1,5 @@
+# Après lancement — différé ou à arbitrer
+US05F compléments commerciaux (parrainage, codes, cosmétiques hors QG, analyses respectueuses) différée. Vente de chapeaux non autorisée ; éviter hasard payant, envisager cosmétiques gagnés seulement. Offre du jour et extension réserve différées. Sons propres élites, finitions QG facultatives, harmonisation PT-BR générale à planifier selon retours. N'ouvrir que sur preuve de besoin.
+Authentification réelle/cloud économique, annonces et achats commerciaux différables ; première bêta offline centrée jeu. Évaluer conservation données, coûts, politiques Google, rétention et viabilité avant activation.
+Aucune date, ordre précis post-publication ou promesse de nouvelles fonctionnalités. Réexaminer roadmap sur retours, sans dégrader acquis.
+Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dossier maître V7 (12/12/2026, avant V10.80), notamment registres V6/V7 et prompts ; R = rapports Claude transmis le 13/12/2026 dans PILOTE ; D = décisions explicites dans les échanges avec le propriétaire. Voir collaboration/contributions/2026-12-13-PILOTE.md. Les rapports ne sont pas des tests reproduits.

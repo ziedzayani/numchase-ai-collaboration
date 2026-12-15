@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-15",
+  "contributor": "PILOTE",
+  "repository_visibility": "public",
+  "scope": "documentation_only",
+  "game": {
+    "main_reported": "e893a4d",
+    "version_reported": "10.89",
+    "version_code": 226,
+    "cumulative_candidate": {
+      "version": "10.90",
+      "version_code": 227,
+      "status": "PROPOSED",
+      "confirmed": false
+    },
+    "release_validated": false,
+    "source_review": {
+      "observed_ref": "30097522be07a44cfbca4c3c55299b672edda221",
+      "scope": "US04A static only",
+      "date": "2026-12-14",
+      "physical_capture_version_confirmed": false
+    }
+  },
+  "sessions": [
+    {
+      "id": "claude-1",
+      "branch": "us-04f-stabilisation",
+      "commits": [
+        "792ad1b",
+        "0d4744d"
+      ],
+      "status": "FROZEN",
+      "evidence_level": "REPORTED"
+    },
+    {
+      "id": "claude-2",
+      "branch": "us-05-socle-serveur",
+      "commits": [
+        "a4f0090"
+      ],
+      "status": "FROZEN",
+      "evidence_level": "REPORTED"
+    },
+    {
+      "id": "claude-3",
+      "branch": "us-04g-theme",
+      "last_known_commit": "341311c",
+      "current_head": null,
+      "status": "IN_PROGRESS",
+      "evidence_level": "REPORTED"
+    }
+  ],
+  "flags": {
+    "hats_sale": false,
+    "family_ready": false,
+    "us05f": "DEFERRED",
+    "auth_operational": false,
+    "commercial_live": false,
+    "firebase_live": false,
+    "apk_limit_bytes": 15000000,
+    "exception_16000000_approved": false,
+    "confort_price_approved": false,
+    "prototype_four_taps_enabled": false
+  },
+  "verification": {
+    "apk_static": "VERIFIED_LOCAL_FILES",
+    "git_game_sources": "NOT_VERIFIED",
+    "physical": "NOT_VERIFIED",
+    "human": "NOT_VERIFIED",
+    "firestore_live": "NOT_VERIFIED"
+  },
+  "exchanges": [
+    {
+      "id": "PILOTE-20261213-MERGE",
+      "from": "PILOTE",
+      "to": "Claude3",
+      "status": "IN_PROGRESS",
+      "reference": "collaboration/CHATGPT_TO_CLAUDE.md"
+    },
+    {
+      "id": "PILOTE-20261213-UX",
+      "from": "PILOTE",
+      "to": "ATELIER",
+      "status": "OPEN",
+      "reference": "collaboration/REVIEW_REQUESTS.md"
+    },
+    {
+      "id": "PILOTE-20261213-QA",
+      "from": "PILOTE",
+      "to": "VIGIE",
+      "status": "BLOCKED",
+      "reference": "quality/TEST_STRATEGY.md"
+    },
+    {
+      "id": "PILOTE-20261214-US04A-CORR-01",
+      "from": "PILOTE",
+      "to": "Claude gameplay / cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/approved/US04A-CORR-01.md",
+      "us": "US04A-CORR-01",
+      "issue": "BUG-019",
+      "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261214-PAUSE-CORR-01",
+      "from": "PILOTE",
+      "to": "Claude gameplay / cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/backlog/US-PAUSE-01-CORR-01.md",
+      "us": "US-PAUSE-01-CORR-01",
+      "issue": "BUG-020",
+      "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261214-US04B-AMEL-01",
+      "from": "PILOTE",
+      "to": "Claude gameplay / cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/backlog/US04B-AMEL-01.md",
+      "us": "US04B-AMEL-01",
+      "implementation_started": false
+    },
+    {
+      "id": "PILOTE-20261215-US05A-AMEL-01",
+      "from": "PILOTE",
+      "to": "Claude cumulative",
+      "status": "OPEN",
+      "reference": "user-stories/backlog/US05A-AMEL-01.md",
+      "us": "US05A-AMEL-01",
+      "implementation_started": false
+    }
+  ],
+  "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
+  "open_questions": "decisions/OPEN_QUESTIONS.md"
+}

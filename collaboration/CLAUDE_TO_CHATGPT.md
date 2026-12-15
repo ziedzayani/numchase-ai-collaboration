@@ -1,0 +1,6 @@
+# Rapports Claude → ChatGPT
+Répondre à l'ID de demande, date, session, branche, base, têtes, fichiers partagés, conflits et résolutions ; US et décisions ; tests exacts (commandes, environnement, résultat avant/après dernière modification), preuves, APK (nom/taille/hash/commit/variant/signature déclarée), captures autorisées, limites, anomalies, décisions attendues. Pas de secret ni binaire public.
+Dernières passations : S1 792ad1b/0d4744d stabilisation et test déterministe ; S2 a4f0090 clôture et fusion V10.89, 8646/1 tests +33 serveur annoncés ; S3 tête actuelle et rapport cumulatif manquants. Voir reviews/technical/APK_HISTORY.md et STATUS.json. Aucun test réel n'est déduit de ces rapports.
+
+## Rapport directement dans GitHub
+Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'accès en écriture est autorisé, enregistrer un rapport daté lié à l'US et à sa demande parent, puis donner le commit/PR et le lien de reprise. Mettre à jour la passation en fin de lot ; si écriture bloquée, le signaler. Voir [WORKFLOW_US.md](WORKFLOW_US.md) et [modèle](../templates/PASSATION_TEMPLATE.md).

@@ -1,0 +1,13 @@
+# Historique et remplacements
+- Avant V10.80 : dossier maître V7 (12/12, 07h45) prévaut sur V6/V5 pour son époque. US01–03 corrections/immersion/thème historique ; US03A suppression Calcul ; US03B pédagogie ; US04–D progression, diversité, plaisir, certificats, boss. Deux sessions ; fusion V10.80 attendue, état désormais dépassé.
+- Ancien objectif 10 Mo et minSdk23 : remplacés par 15M décimal et minSdk24 à V10.88. Exception 16M encore proposée seulement.
+- Ancien plan gains/prix/packs US05B à simuler : B+ validé V10.84, pas réexécuter anciennes valeurs. Plan cloud complet V7 : plus récent découpage carrière/économie/droits, transfert ponctuel et limite offline ; O-005.
+- V10.85 : harmonisation narrative et images externalisées, V10.87 : US04F premier pas. V10.88 : socle commercial test ; V10.89 : finitions et prototype désactivé, dernières corrections 792ad1b/0d4744d. Trois sessions, S3 exclusive US04G.
+- Ancien accueil V7 remplaçait tuile Bureau par Défie un ami ; dernière décision exige Carte/QG/Bureau et quatre accès Entre amis, remplace cette organisation. Ancienne palette ivoire/fond blanc dominant remplacée pour menus/accueil par bleu uni, jaune et blanc doux pour lecture. Aucune illustration de fond général ; scènes dédiées conservées.
+- US05D prépayé temporaire historique : Confort permanent recommandé désormais, prix non validé. V10.88 authentification seulement prototype, pas de service actif.
+- 13/12/2026 : gel 1/2, fusion thème en cours, recette unique puis humains. Dépôt collaboration initialement demandé privé, propriétaire a ensuite explicitement autorisé public ; pas d'autorisation de publier code/actifs/secrets. La branche documentaire ne valide pas le jeu.
+Voir décisions identifiées D-001 à D-022. Dates exactes anciennes à compléter si messages originaux disponibles.
+Sources : C = contexte commun NUMCHASE-STUDIO-CONTEXTE.md (13/12/2026) ; H = dossier maître V7 (12/12/2026, avant V10.80), notamment registres V6/V7 et prompts ; R = rapports Claude transmis le 13/12/2026 dans PILOTE ; D = décisions explicites dans les échanges avec le propriétaire. Voir collaboration/contributions/2026-12-13-PILOTE.md. Les rapports ne sont pas des tests reproduits.
+
+## 13/12/2026 — Organisation opérationnelle des US
+Zied précise que le dépôt doit servir à préparer les US et échanger les consignes et les rapports sans copier-coller entre ChatGPT et Claude, puis reprendre via une conversation associée à un ou plusieurs IDs d'US. Les conversations peuvent être supprimées manuellement après passation durable. Cette orientation complète le protocole documentaire et ne donne pas de nouvelle autorisation applicative. Mise en œuvre documentaire : [WORKFLOW_US.md](../collaboration/WORKFLOW_US.md).
