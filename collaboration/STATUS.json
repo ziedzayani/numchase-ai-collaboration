@@ -5,7 +5,7 @@
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
-    "main_reported": "309cdc3",
+    "main_reported": "acc8e10",
     "version_reported": "10.95",
     "version_code": 232,
     "cumulative_candidate": {
@@ -235,7 +235,8 @@
         "acc8e10"
       ],
       "apk": null,
-      "pushed": false
+      "pushed": true,
+      "main": "acc8e100992f85f6d86850e82163d852383103f9"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",
