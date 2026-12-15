@@ -14,3 +14,6 @@ Zied précise que le dépôt doit servir à préparer les US et échanger les co
 
 ## 14/12/2026 — Présentation des investigations (Zied)
 Après la présentation des témoignages (constat « Un seul des deux témoins dit vrai » / « Les deux disent vrai ou les deux se trompent »), Zied la juge conforme et demande de supprimer la question classique et le OUI/NON redondants lorsque le constat fournit déjà l'information, pour toutes les méthodes d'investigation (immersion, charge mentale). Illustrations originales, logique mathématique, déplacement et carnet strictement inchangés ; cadres et thème graphique non touchés pour l'instant (deuxième temps). Appliqué dans US04A-CORR-01 (commit applicatif local `9276db7`). Source : message de Zied à Claude, 14/12/2026 15 h 27.
+
+## 15/12/2026 — Dotation de découverte des pouvoirs (Zied)
+Zied lance US05A-AMEL-01 et autorise les deux cadeaux prévus aux enquêtes 2 et 4 du premier dossier (Nouvelles questions ×1, Bouclier ×1), sous réserve des contrôles économiques de la fiche ; illustrations et textes courts ; moteur, carnet et thème inchangés. Cette autorisation ne rouvre pas l'économie. Source : message de Zied à Claude, 15/12/2026 0 h 29.

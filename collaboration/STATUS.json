@@ -142,10 +142,13 @@
       "id": "PILOTE-20261215-US05A-AMEL-01",
       "from": "PILOTE",
       "to": "Claude cumulative",
-      "status": "OPEN",
+      "status": "REVIEW_NEEDED",
       "reference": "user-stories/backlog/US05A-AMEL-01.md",
       "us": "US05A-AMEL-01",
-      "implementation_started": false
+      "implementation_started": true,
+      "gifts_authorized_by_owner": true,
+      "implemented_on": "b1babf6",
+      "report": "collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md"
     },
     {
       "id": "CLAUDE-20261214-CORR-01",
@@ -192,6 +195,22 @@
       "rebase_required": false,
       "implemented_on": "0f01232 (V10.91/228)",
       "main": "b1babf6b2d9e8bbeae8470f17ad26c7dfbcf0ff7"
+    },
+    {
+      "id": "CLAUDE-20261215-US05A-AMEL-01",
+      "from": "Claude",
+      "to": "PILOTE/VIGIE/ATELIER",
+      "status": "REVIEW_NEEDED",
+      "reference": "collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md",
+      "us": "US05A-AMEL-01",
+      "evidence_level": "BROWSER",
+      "base": "b1babf6",
+      "local_commits": [
+        "e2a9921",
+        "89d8ef6"
+      ],
+      "apk": null,
+      "pushed": false
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

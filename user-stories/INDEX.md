@@ -19,7 +19,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US04F.4](implemented/US04F.4.md) | Prototype tour à quatre appuis | Rapporté | V10.89 prototype, validation non acquise |
 | [US04G](in-progress/US04G.md) | Thème centralisé et UX/UI | En cours | S3 seule ; cumulative V10.90/227 à confirmer |
 | [US05A](implemented/US05A.md) | Valorisation des 23 pouvoirs | Rapporté | V10.78/89 +792ad1b |
-| [US05A-AMEL-01](backlog/US05A-AMEL-01.md) | Découverte progressive des pouvoirs | PROPOSED | Deux cadeaux limités à autoriser ; priorité P1 proposée |
+| [US05A-AMEL-01](backlog/US05A-AMEL-01.md) | Découverte progressive des pouvoirs | Lots A et B IMPLEMENTED sur b1babf6 (BROWSER), non poussés, revue à faire | Lancée 15/12, deux cadeaux autorisés par Zied ; [rapport](../collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md) |
 | [US05B](implemented/US05B.md) | Économie Chapeaux / B+ | Rapporté | V10.84/88 ; gel |
 | [US05C](implemented/US05C.md) | Publicité responsable / AdMob | Rapporté | Socle test seulement ; activation non approuvée |
 | [US05D](implemented/US05D.md) | Billing et Confort | Rapporté | Clôture US05, pas recette service réel |

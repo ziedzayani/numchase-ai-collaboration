@@ -2,6 +2,8 @@
 
 15/12/2026. Parent US05A. Priorité P1 proposée. Statut PROPOSED, objectif demandé par Zied ; lancement et dotation à autoriser explicitement. Responsable Claude détenteur de la base cumulative, coordination économie et thème. Échange PILOTE-20261215-US05A-AMEL-01.
 
+État au 15/12 (Claude) : lancée par Zied à 0 h 29, deux cadeaux autorisés ; lots A et B IMPLEMENTED sur b1babf6 (BROWSER), non poussés — [rapport](../../collaboration/contributions/2026-12-15-CLAUDE-US05A-AMEL-01.md).
+
 ## Objectif
 En tant que nouveau détective, découvrir naturellement les pouvoirs dès le Port, comprendre leur intérêt et les utiliser volontairement, sans achat obligatoire, long tutoriel ni surcharge. Garder l'expérience entièrement jouable sans pouvoirs.
 
