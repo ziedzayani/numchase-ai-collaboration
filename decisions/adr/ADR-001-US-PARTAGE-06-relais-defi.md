@@ -453,6 +453,13 @@ octets ; boîte la plus lourde possible 14 854 octets.
   pas tant que les défis restent petits.
 - Le quota d'écriture reste la limite : 20 000 réponses déposées par jour, quelle que soit la taille des défis.
 
+### Ajout du 15/12 : option « Même enquête pour tous »
+Demandée par Zied après la validation. Cochée par défaut, elle ne change rien. Décochée, chaque joueur joue une
+enquête qui lui est propre, aux mêmes réglages ; sa graine est dérivée de celle du défi et de l'identifiant de son
+téléphone, donc jamais retirée. L'architecture du relais n'est pas touchée : la boîte, le NR et les règles portent
+toujours la graine du défi, et le signal tient sur un bit libre du NC. Ce que l'option ne peut pas donner : un
+classement strictement équitable, puisque les enquêtes diffèrent ; le classement le dit.
+
 ### Niveau de preuve à ce jour
 Compilation, tests JUnit, suite du jeu sur navigateur avec relais simulé, règles et client réel en **émulateur**.
 Rien sur un service réel ni sur un téléphone.

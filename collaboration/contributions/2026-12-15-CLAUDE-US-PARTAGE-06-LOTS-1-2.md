@@ -14,15 +14,17 @@ Zied, dans la conversation Claude du 15/12/2026 (à consigner par PILOTE dans le
 - participation 7 jours, lecture 30 jours, historique gardé sur le téléphone ; classement visible de tous ;
 - aucun trafic pour les joueurs non concernés ;
 - faille des règles signalée par PILOTE à corriger, audit contradictoire en émulateur exigé ;
-- aucun déploiement réel, aucun passage à Blaze, aucune dépense sans accord ; APK sous 15 Mo.
+- aucun déploiement réel, aucun passage à Blaze, aucune dépense sans accord ; APK sous 15 Mo ;
+- **option « Même enquête pour tous »**, cochée par défaut (demande de 17 h 10, après mon avis ; Zied a précisé
+  qu'aucun ancien jeu n'existe sur un appareil).
 
 ## Références
 
 - Base : `numero-en-fuite` main `6fa5bead` (V10.98 / 235), inchangée sur GitHub.
-- Travail : branche **locale** `us-partage-06-relais`, 5 commits, tête `8877210`, **V10.99 / 236**. **Rien n'est
+- Travail : branche **locale** `us-partage-06-relais`, 7 commits, tête `a9f2cec`, **V10.99 / 236**. **Rien n'est
   poussé** sur le dépôt du jeu (la session n'y a qu'un accès en lecture, et le push applicatif demande un accord
-  distinct). Paquet Git remis à Zied : `us-partage-06-relais.bundle`, 258 980 octets, SHA-256
-  `636a48d465619b6d5bb86460b2f8fa730595abce1247337cef84635b58ece221`
+  distinct). Paquet Git remis à Zied : `us-partage-06-relais.bundle`, 384 586 octets, SHA-256
+  `ae60f273853c912232e97cc088f0d8170ee0b2451007856f42b10d069eccfd39`
   (`git fetch us-partage-06-relais.bundle us-partage-06-relais`).
 - Étiquette locale de sauvegarde : `backup-avant-us-partage-06`.
 
@@ -42,6 +44,22 @@ Zied, dans la conversation Claude du 15/12/2026 (à consigner par PILOTE dans le
 - 11 textes dans les 10 langues. Aucun changement de moteur, de carnet, d'économie, de `FRIEND_ENGINE`, de
   `NET_PROTOCOL`, de `DATA_GEN`.
 
+**Option « Même enquête pour tous »** (ajoutée le 15/12 à la demande de Zied)
+- Case au-dessus du bouton « Jouer cette enquête » du dossier du défi, cochée par défaut : comportement de toujours.
+- Décochée : chaque joueur reçoit une autre enquête (autre numéro, autre déroulement) avec les mêmes réglages —
+  niveau, tours, règle, titre, investigation. Le lanceur joue la sienne avant d'envoyer.
+- **Pas de second tirage** : la graine d'un joueur est calculée à partir de la graine du défi et de l'identifiant
+  de son téléphone (celui du Wi-Fi, gardé par le code de sauvegarde). Rouvrir le défi redonne la même enquête, même
+  si la liste des défis joués est perdue ; le défi reste noté « joué » dès le départ.
+- **Compatibilité** : le choix tient sur un bit libre du NC (16 du 4e signe). Un code créé avant ne l'a jamais et se
+  rejoue tel quel ; le NR, `FRIEND_ENGINE`, le relais et les règles Firestore ne changent pas. Le défi gardé, le NR
+  et la boîte du relais portent toujours la graine du défi.
+- **Équité** : le classement affiche « Enquêtes différentes : mêmes règles, numéros différents ». Limite dite à
+  Zied : la difficulté est équivalente en moyenne (mêmes réglages), pas partie par partie ; la chance du tirage
+  entre dans le score. Un joueur qui efface les données du jeu change d'identifiant, donc de tirage — comme il peut
+  déjà rejouer un défi aujourd'hui.
+- 5 textes dans les 10 langues.
+
 **Lot 2 — relais (règles, client Kotlin, purge)**
 - Règles Firestore corrigées et auditées : voir
   [l'audit](../../reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md).
@@ -58,10 +76,11 @@ Zied, dans la conversation Claude du 15/12/2026 (à consigner par PILOTE dans le
 | Client Kotlin réel contre les règles réelles, `npm run test:relay:client` | EMULATOR | 1 test, 0 échec (dépôt, doublon, lecture, 99 réponses, 100e refusée) |
 | `RelayClientTest` (JUnit, services en doublure) | compilation + test | 14 tests, 0 échec ; 150 téléphones simultanés → 99 entrées |
 | Tous les tests Kotlin de la compilation release | compilation + test | 82 tests, 0 échec, 1 ignoré (celui de l'émulateur, hors émulateur) |
-| Bloc `US-PARTAGE-06` de la suite du jeu (relais simulé) | BROWSER | 42 vérifications, 0 échec |
+| Blocs `US-PARTAGE-06` de la suite du jeu (relais simulé ; option « Même enquête pour tous ») | BROWSER | 82 vérifications, 0 échec (42 + 40) |
 | Suite complète du jeu, 1er passage (avant le dernier correctif) | BROWSER | 8 717 réussies, **1 échec** : voir « Anomalies » |
-| Suite complète du jeu, 2e passage sur la tête `8877210` | BROWSER | en cours au moment de ce dépôt ; résultat ajouté par un commit suivant |
-| `npm run check` (types, fichiers générés, ESLint, Prettier) | STATIC | 0 erreur, 13 avertissements (comme avant) |
+| Suite complète du jeu, 2e passage, commit `8877210` (lots 1 et 2, avant l'option) | BROWSER | **8 718 réussies, 0 échec** |
+| Suite complète du jeu, 3e passage, tête `a9f2cec` (avec l'option) | BROWSER | en cours au moment de ce dépôt ; résultat ajouté par un commit suivant |
+| `npm run check` (types, fichiers générés, ESLint, Prettier) | STATIC | 0 erreur, 10 avertissements (aucun ajouté) |
 | `npm run apk:local` (APK de contrôle, clé jetable) | compilation | « APK VÉRIFIÉ », voir ci-dessous |
 
 Ce que couvrent les demandes de Zied :
@@ -80,7 +99,7 @@ Ce que couvrent les demandes de Zied :
 
 | Mesure | Valeur |
 |---|---|
-| APK de contrôle V10.99 / 236, signé (clé jetable), commit `8877210` | **12 105 446 octets** (limite 15 000 000) ; SHA-256 `3f83cfe1e783d225f2f24c52fc0c4fed54ae419661aaed3922c3f617a61886e9` |
+| APK de contrôle V10.99 / 236, signé (clé jetable), commit `a9f2cec` | **12 107 354 octets** (limite 15 000 000) ; SHA-256 `cd42b12e68e51fec14ddd3956410b21d3df3b1568016f401df54f585043e8549` |
 | Autorisations | 5, inchangées |
 | Rappel : base V10.98 non signée (lot 0) | 12 092 994 octets |
 | Réponse REST, boîte de 99 réponses | 10 587 octets ; la plus lourde possible : 14 854 octets |
@@ -92,7 +111,10 @@ L'APK de contrôle n'est pas remis : clé jetable, il ne doit pas être install�
 
 - **Régression trouvée par la suite complète, corrigée** : mon premier code numérotait « Ami 1 » une réponse sans
   prénom que le jeu nommait « Ami 2 » (test `US-PARTAGE-03`). La numérotation d'origine est rétablie ; le 2e
-  passage de la suite porte sur le code corrigé.
+  passage de la suite, sur le code corrigé, ne compte aucun échec.
+- **Option, premier emplacement abandonné** : la case était d'abord dans le dossier, où le bouton du bas la
+  recouvrait sur les petits écrans (constaté par capture). Elle est maintenant au-dessus du bouton, visible dans
+  les 10 langues en 360 × 640 et 320 × 568 (20 contrôles).
 - **Navigateur des tests** : le Chromium attendu par Playwright 1.49.1 ne se télécharge pas dans la session ; la
   suite a tourné sur le Chromium 158 déjà présent sur la machine. Les passages ont duré environ 70 minutes au lieu
   de 40.
@@ -127,6 +149,7 @@ n'existe pas ; la page du classement gardée hors de l'état partagé en Wi-Fi p
 ## Passation
 
 - État : lots 1 et 2 IMPLEMENTED et TESTED dans le périmètre ci-dessus (émulateur et navigateur) ; rien de VALIDATED.
+- Option « Même enquête pour tous » : à faire relire par PILOTE (équité, libellés) et ATELIER (emplacement de la case).
 - Reprise : PR nº 4 de ce dépôt ; dans le jeu, branche locale `us-partage-06-relais` ou son paquet Git ; fiche
   `docs/us/todo/US-PARTAGE-06-classement-partage.md` et `server/relay/README.md` dans cette branche.
 - Prochain responsable : Zied (décisions 1 à 5), VIGIE (revue de l'audit et du code), ATELIER (écran du
