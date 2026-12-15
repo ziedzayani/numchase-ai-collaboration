@@ -32,3 +32,6 @@
 
 ## 2026-12-15 — US05A-AMEL-01
 - Proposition de découverte progressive des pouvoirs au Port, deux cadeaux limités à autoriser, contrôles d'idempotence et recette humaine. Aucun développement lancé.
+
+## 2026-12-15 — Revue PILOTE V10.93
+- Vérification statique APK 10.93/230, ref 4dfc253 ; proposition US04G-CORR-01 ; risque AC03 US05A-AMEL-01 ; lot A US04B-AMEL-01 présent. Voir reviews/game-design/2026-12-15-V10.93-PROGRESSION.md. Aucun test physique ni modification applicative.
