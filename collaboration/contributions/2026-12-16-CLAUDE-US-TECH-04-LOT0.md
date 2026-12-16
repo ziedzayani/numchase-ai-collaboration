@@ -325,3 +325,22 @@ cohérente** (manifeste fusionné, URI de partage ouverte sur appareil, installa
   du lot 1.
 - Références : branche `docs/claude-us-tech-04-lot0-2026-12-16` (partie de `448c2f8`), PR vers
   `docs/vigie-us-tech-04-identite-android-2026-12-16`.
+
+## Addendum du 16/12/2026, 12 h 51 — information du propriétaire : le jeu n'est installé nulle part
+
+Zied indique que NumChase **n'est installé sur aucun appareil pour le moment** (déclaration du propriétaire, non vérifiable
+depuis ce dépôt). Effets sur ce rapport, sans changer son état (lot 0, REVIEW_NEEDED) :
+
+| Point du rapport | Effet |
+|---|---|
+| § 6.3 protocole de protection | réduit à : conserver tout fichier de sauvegarde NEF2/NEF1 déjà existant (sauvegarde du propriétaire, éventuel export antérieur) ; plus de captures ni de comparaison sur téléphone |
+| § 6.4, D4 (portefeuille, pouvoirs, droits) | **plus de perte à arbitrer sur appareil** : aucun portefeuille installé à transférer ; recommandation **a** inchangée et sans coût ; options b et c sans objet tant que rien n'est installé |
+| § 5.3 point 3 (certificat de l'ancienne application) | sans objet |
+| R4, R5, D8 (confusion entre deux applications, attente de transfert) | levés pour le propriétaire ; restent valables pour d'éventuels testeurs ou appareils de test portant une ancienne version |
+| § 8 coexistence | reste à **prouver en recette** (S1) sur un appareil ou émulateur de test où l'on installe volontairement une ancienne version, car l'autorité du provider (R1) reste le piège principal |
+| D5 (suffixe des APK de contrôle) | inchangé : la cause des refus de mise à jour (debug/release, clés jetables) subsiste |
+| Services (§ 7) | inchangé ; l'application Play n'étant pas créée, le nouvel identifiant peut y être enregistré directement |
+
+Conclusion : la migration devient une **simple bascule d'identité** pour le propriétaire (installation neuve, aucune donnée
+personnelle à préserver sur appareil). Le lot 0, le plan des lots 1 et 2 et les arbitrages D1, D2, D3, D5, D6 et D7 sont
+inchangés ; D4 et D8 deviennent à faible enjeu. Aucune action applicative n'a été entreprise.
