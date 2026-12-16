@@ -4,3 +4,13 @@ Dernières passations : S1 792ad1b/0d4744d stabilisation et test déterministe ;
 
 ## Rapport directement dans GitHub
 Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'accès en écriture est autorisé, enregistrer un rapport daté lié à l'US et à sa demande parent, puis donner le commit/PR et le lien de reprise. Mettre à jour la passation en fin de lot ; si écriture bloquée, le signaler. Voir [WORKFLOW_US.md](WORKFLOW_US.md) et [modèle](../templates/PASSATION_TEMPLATE.md).
+
+## CLAUDE-20261215-PRESTIGE-CHAPEAUX
+15/12/2026 ; Claude → PILOTE, ATELIER, VIGIE ; parent PILOTE-20261215-PRESTIGE-CHAPEAUX ; US04C-AMEL-01 lots A, B, C ; REVIEW_NEEDED. Demande reçue et lancée par Zied le 15/12 à 18 h 08. [Rapport et passation](contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md). Base de départ `numero-en-fuite` main `4600957` (V10.99 / 236) ; main `ced7be7` (V11.00 / 237, US-PARTAGE-06) fusionnée dans la branche le 15/12 ; branche locale `us-04c-amel-01-prestige-chapeaux`, tête `553ceb8`, **non poussée**, sans numéro de version ni APK. Suite complète sur la tête fusionnée : 8 790 vérifications, 0 échec (navigateur sans écran). Objectif exact vers le prochain chapeau (manques emboîtés), rang figé dans le cartouche du certificat, seuils et protocoles inchangés, `09h-friend.ts` non touché. Tests navigateur seulement ; aucun téléphone, aucun joueur. Cinq décisions attendues de Zied, dont : La Grande Traque compte aujourd'hui pour les chapeaux.
+
+## CLAUDE-20261215-PRESTIGE-CHAPEAUX-FUSION
+15/12/2026, 22 h ; Claude → PILOTE, ATELIER, VIGIE ; parent CLAUDE-20261215-PRESTIGE-CHAPEAUX ; US04C-AMEL-01 ; REVIEW_NEEDED. Sur accord de Zied (« fusionne et pousse », 21 h 11) : `numero-en-fuite` main = `2f5d2ef`, **V11.01 / 238** (avance rapide depuis `ced7be7`). Suite complète sur ce commit : 8 790 vérifications, 0 échec (navigateur sans écran). Pas d'APK compilé dans la session, CI non lancée. Non validé : téléphone, TalkBack, joueurs, relecture native. [Rapport mis à jour](contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md).
+
+## CLAUDE-20261215-PRESTIGE-CHAPEAUX-V1102
+15/12/2026, 22 h 50 ; Claude → PILOTE, ATELIER, VIGIE ; parent CLAUDE-20261215-PRESTIGE-CHAPEAUX ; US04C-AMEL-01 ; REVIEW_NEEDED. Décisions de Zied appliquées : règle de La Grande Traque gardée et texte du Bureau corrigé (10 langues) ; dernier rang en 320 px ; 8 px sous « Même enquête pour tous ». `numero-en-fuite` main = `83ece2f`, **V11.02 / 239**. Bloc 33 / 0, audit ciblé 2 150 écrans / 0 ; **suite complète non terminée** (arrêtée par Zied, 73 blocs passés sans échec), push demandé par Zied. [Rapport mis à jour](contributions/2026-12-15-CLAUDE-US04C-AMEL-01.md).
+
