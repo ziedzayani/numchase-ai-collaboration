@@ -29,11 +29,11 @@
       "version_code": 235
     },
     "main_observed": {
-      "ref": "ffd666beefc9d56a2e06781899b200b6a96e6524",
-      "version": "11.05",
-      "version_code": 242,
+      "ref": "2409017686bf5dd3b946e63f47eeceb2ba8dd44f",
+      "version": "11.07",
+      "version_code": 244,
       "date": "2026-12-16",
-      "scope": "US-TECH-04 lot 0, lecture seule STATIC"
+      "scope": "US-TECH-04, main reconfirmé avant fusion"
     }
   },
   "sessions": [
@@ -237,21 +237,22 @@
       "reference": "collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT1.md",
       "us": "US-TECH-04",
       "evidence_level": "COMPILATION",
-      "game_main": "ffd666b",
-      "game_version": "11.05 / 242",
+      "game_main": "2409017",
+      "game_version": "11.08 / 245 (branche)",
       "implementation_started": true,
       "pushed": true,
       "local_branch": "us-tech-04-identite",
-      "local_head": "2a8f074",
+      "local_head": "12825ac",
       "compiled": true,
       "us_status": "PROPOSED",
       "remote_branch": "us-tech-04-identite",
       "merged": false,
       "ci_run": false,
       "compiled_variant": "control APK, temp key, com.asya.numchase.ctl",
-      "apk_bytes": 12441630,
-      "apk_sha256": "9f56ee09c0b7f3585f6443b5bf04b449619140d55a70412b066cd590bf182a20",
-      "kotlin_tests": "83 run, 0 failed, 1 skipped"
+      "apk_bytes": 12443458,
+      "apk_sha256": "77babf2cd65f0c3324bc4ca71b148a72976b7bb2fbb01488ad1df434558a03e0",
+      "kotlin_tests": "83 run, 0 failed, 1 skipped",
+      "merged_main_into_branch": true
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

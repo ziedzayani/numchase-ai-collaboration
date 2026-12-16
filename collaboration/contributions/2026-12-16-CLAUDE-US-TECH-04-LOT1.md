@@ -114,3 +114,14 @@ applications d'identifiants différents peuvent coexister sans conflit d'autorit
 **Ce que cette compilation ne prouve pas** : (1) l'APK porte `.ctl`, **pas** l'identifiant final `com.asya.numchase` : PKG-01 exact et PKG-10 exigent un
 APK signé par la clé durable ; (2) aucune installation, aucune mise à jour A→B, aucun rejet de certificat (S1 à S3), aucune coexistence ; (3) tests navigateur
 du jeu, carnet, 10 langues/RTL, Wi-Fi : non faits ; (4) `PKG-04` impossible sans clé durable. Statut US-TECH-04 : toujours PROPOSED.
+
+## Fusion préparée du 16/12/2026, 17 h 50 — `main` a avancé : V11.07 / 244
+
+Constat avant de commencer : `main` de `numero-en-fuite` est passé de `ffd666b` à **`2409017` (V11.07 / 244)** (V11.06 recette US 04G, V11.07 US-PARTAGE-06). Les versionCode 243 et 244 sont donc pris ; **la migration devient V11.08 / 245** (mon « 243 réservé » est caduc).
+
+- **Fusion de `main` dans `us-tech-04-identite`** (merge, pas de réécriture d'historique), tête **`12825ac`**, poussée sur la branche ; **`main` inchangé** (`2409017`). Pas de PR, pas de fusion dans `main`, pas de CI.
+- Conflits : **uniquement** les 3 pages générées, résolues par reconstruction (`npm run build`), jamais à la main. Le renommage Git a suivi `RelayClientTest.kt` modifié par V11.07 sans conflit. Aucune occurrence `com.atelier` restante dans les sources ni les pages.
+- Version 11.08 / 245 (`app/build.gradle`, `package.json`, `package-lock.json`), entrée `CHANGELOG.md`, ligne US-TECH-04 « En cours » dans `docs/us/AVANCEMENT.md`.
+- Preuves : `npm run check` exit 0 ; **recompilation de contrôle réussie** (`apk:local`, `ALLOW_TEMP_KEY=1`) : `NumChase-V11.08-controle.apk`, **12 443 458 octets**, SHA-256 `77babf2cd65f0c3324bc4ca71b148a72976b7bb2fbb01488ad1df434558a03e0`, paquet `com.asya.numchase.ctl`, 245 / 11.08, 5 autorisations, traçabilité sur le commit `12825ac`, **83 tests Kotlin, 0 échec, 1 ignoré**.
+- **Toujours non prouvé** : tests navigateur du jeu (Chromium indisponible ici) ; clé durable et identifiant exact `com.asya.numchase` ; installation, coexistence, mise à jour A→B, rejet de certificat ; Wi-Fi. La fusion de V11.07 n'a pas été testée par la suite complète.
+- **Reste à décider par Zied** : ouverture d'une PR `us-tech-04-identite` → `main` et moment de la fusion (fenêtre de gel : toute nouvelle branche touchant `app/src/**/*.kt` ou les pages générées entrera en conflit) ; clé durable (aucune à ce jour).
