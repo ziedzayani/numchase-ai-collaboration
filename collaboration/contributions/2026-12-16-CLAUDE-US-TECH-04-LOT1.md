@@ -90,3 +90,27 @@ Zied a répondu « oui push et fais tes recommandations ». Faits :
 - **Reste ouvert** : compilation et signature (lot 2), clé durable à vérifier ou créer par Zied, D3 à la bêta, D8, fusion dans
   `main` (fenêtre de gel des autres sessions, 33 fichiers renommés). La variante **debug** garde le même identifiant que la release
   avec une autre signature : autre source de refus de mise à jour, **non traitée** (la fiche impose de ne pas ajouter de variante).
+
+## Compilation de contrôle du 16/12/2026, 13 h 09 (autorisée par Zied : « lance »)
+
+Commande : `ALLOW_TEMP_KEY=1 npm run apk:local` sur `us-tech-04-identite`, tête `2a8f074`, arbre propre. Résultat : **APK VÉRIFIÉ**, exit 0,
+Gradle `BUILD SUCCESSFUL` en 3 min 1 s. Niveau de preuve : **COMPILATION + statique sur l'APK** ; aucun appareil.
+
+| Mesure | Valeur |
+|---|---|
+| Fichier | `NumChase-V11.05-controle.apk` (binaire non déposé ici) |
+| Taille | **12 441 630 octets** (< 15 000 000) |
+| SHA-256 | `9f56ee09c0b7f3585f6443b5bf04b449619140d55a70412b066cd590bf182a20` |
+| Identifiant APK | **`com.asya.numchase.ctl`** (suffixe D5 : clé jetable), versionCode 242, versionName 11.05 |
+| Certificat (clé jetable, sans valeur durable) | `3a6b280c9896e1e3cd4e1d20ead00efced810ae1e438839b43d47916169a0528` |
+| Manifeste fusionné | autorité `com.asya.numchase.ctl.share` ; **autorité `…ctl.playgamesinitprovider` (SDK Play Jeux) dérivée elle aussi de l'identifiant** ; aucune occurrence `com.atelier` |
+| Contrôles du script | aligné, signé, non débogable, minSdk 24, targetSdk 36, 4 bibliothèques natives alignées 16 Ko, **5 autorisations**, traçabilité (commit/arbre propre/page), aucun SDK commercial, ponts JavaScript présents après R8, page identique au dépôt, sans outils de test |
+| Tests Kotlin (`testReleaseUnitTest`) | **83 tests, 0 échec, 0 erreur, 1 ignoré** (lus dans les rapports XML) |
+| Fiche `build-info.json` | commit `2a8f074…`, arbre propre, `app` = `com.asya.numchase.ctl` |
+
+**Nouveau constat** : le SDK Play Jeux déclare une seconde autorité dérivée de l'identifiant ; elle suit automatiquement, ce qui confirme que deux
+applications d'identifiants différents peuvent coexister sans conflit d'autorité (à prouver sur appareil, S1).
+
+**Ce que cette compilation ne prouve pas** : (1) l'APK porte `.ctl`, **pas** l'identifiant final `com.asya.numchase` : PKG-01 exact et PKG-10 exigent un
+APK signé par la clé durable ; (2) aucune installation, aucune mise à jour A→B, aucun rejet de certificat (S1 à S3), aucune coexistence ; (3) tests navigateur
+du jeu, carnet, 10 langues/RTL, Wi-Fi : non faits ; (4) `PKG-04` impossible sans clé durable. Statut US-TECH-04 : toujours PROPOSED.
