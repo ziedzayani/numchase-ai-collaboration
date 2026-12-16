@@ -29,11 +29,11 @@
       "version_code": 235
     },
     "main_observed": {
-      "ref": "2409017686bf5dd3b946e63f47eeceb2ba8dd44f",
-      "version": "11.07",
-      "version_code": 244,
+      "ref": "96ae469d758cef4713cc0433a11e6e37f5a4260f",
+      "version": "11.10",
+      "version_code": 247,
       "date": "2026-12-16",
-      "scope": "US-TECH-04, main reconfirmé avant fusion"
+      "scope": "US-TECH-04 fusionnée dans main (avance rapide depuis b4132fc, V11.09/246)"
     }
   },
   "sessions": [
@@ -238,21 +238,25 @@
       "us": "US-TECH-04",
       "evidence_level": "COMPILATION",
       "game_main": "2409017",
-      "game_version": "11.08 / 245 (branche)",
+      "game_version": "11.10 / 247",
       "implementation_started": true,
       "pushed": true,
       "local_branch": "us-tech-04-identite",
-      "local_head": "12825ac",
+      "local_head": "96ae469",
       "compiled": true,
       "us_status": "PROPOSED",
       "remote_branch": "us-tech-04-identite",
-      "merged": false,
+      "merged": true,
       "ci_run": false,
       "compiled_variant": "control APK, temp key, com.asya.numchase.ctl",
-      "apk_bytes": 12443458,
-      "apk_sha256": "77babf2cd65f0c3324bc4ca71b148a72976b7bb2fbb01488ad1df434558a03e0",
+      "apk_bytes": 12725906,
+      "apk_sha256": "820c85e96e40b15920ee0fbdbd61121cb40ecfab3e271c2ae8e7404055d72f0d",
       "kotlin_tests": "83 run, 0 failed, 1 skipped",
-      "merged_main_into_branch": true
+      "merged_main_into_branch": true,
+      "merged_into_main": "96ae469",
+      "previous_main": "b4132fc",
+      "browser_tests_run": false,
+      "backup_tag": "backup-avant-us-tech-04 (local seulement)"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

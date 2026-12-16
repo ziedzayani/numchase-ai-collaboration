@@ -52,3 +52,4 @@
 - Étude seule de la migration vers com.asya.numchase : base V11.05/242, inventaire des impacts, signature, données, plan et risques. Aucun code, clé, compilation ni service touché.
 - US-TECH-04, lot 1 (Claude) : migration minimale en branche locale (applicationId, namespace, 33 fichiers Kotlin, lien de partage, documentation). Rien de poussé, rien compilé.
 - US-TECH-04, lot 1 : compilation de contrôle réussie (clé jetable, `com.asya.numchase.ctl`, 12 441 630 octets, 83 tests Kotlin sans échec). Aucun appareil, aucune clé durable.
+- US-TECH-04 : migration `com.asya.numchase` fusionnée dans `main` du jeu (V11.10 / 247, `96ae469`). Suite navigateur, CI, clé durable et recette sur appareil restent à faire.
