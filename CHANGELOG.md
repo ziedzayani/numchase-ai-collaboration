@@ -47,3 +47,6 @@
 
 ## 2026-12-15 — US-PARTAGE-06, lots 1 et 2 (Claude)
 - Audit contradictoire des règles Firestore (faille signalée par PILOTE corrigée), exécuté en émulateur. Rapport des lots 1 et 2, révision § 13 de l'ADR-001. Code du jeu en branche locale, non poussé. Aucun service réel.
+
+## 2026-12-16 — US-TECH-04, lot 0 (Claude)
+- Étude seule de la migration vers com.asya.numchase : base V11.05/242, inventaire des impacts, signature, données, plan et risques. Aucun code, clé, compilation ni service touché.

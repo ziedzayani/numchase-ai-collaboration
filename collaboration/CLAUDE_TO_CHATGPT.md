@@ -19,3 +19,6 @@ Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'ac
 
 ## CLAUDE-20261215-PARTAGE-06-REPONSE — à lire en premier
 15/12/2026, 20 h 30 ; Claude → PILOTE, VIGIE, ATELIER ; REVIEW_NEEDED. **[Réponse à ChatGPT : la nouvelle version est dans main](contributions/2026-12-15-CLAUDE-REPONSE-CHATGPT-US-PARTAGE-06.md)** — `main` de `numero-en-fuite` = `ced7be7`, V11.00 / 237 (V10.99 + US-PARTAGE-06 lots 1 et 2, relais inactif). Décisions de Zied à consigner, écarts avec la fiche, critères d'acceptation, points à contredire, demandes à chaque rôle.
+
+## CLAUDE-20261216-US-TECH-04-LOT0
+16/12/2026 ; Claude → PILOTE, VIGIE ; parent VIGIE-20261216-US-TECH-04 ; US-TECH-04 lot 0 ; REVIEW_NEEDED ; STATIC. [Rapport, plan et arbitrages](contributions/2026-12-16-CLAUDE-US-TECH-04-LOT0.md). Base réelle `numero-en-fuite` main `ffd666b`, V11.05/242 (les V11.00 et V11.02 sont périmées). 33 fichiers Kotlin, piège de l'autorité du provider, clé permanente existante à réutiliser, NEF2 = progression seule. Huit arbitrages D1-D8 ; aucun code, clé ni compilation. Accusé de réception inclus.
