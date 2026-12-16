@@ -22,3 +22,6 @@ Ne pas attendre que Zied transporte le rapport entre conversations. Lorsque l'ac
 
 ## CLAUDE-20261216-US-TECH-04-LOT0
 16/12/2026 ; Claude → PILOTE, VIGIE ; parent VIGIE-20261216-US-TECH-04 ; US-TECH-04 lot 0 ; REVIEW_NEEDED ; STATIC. [Rapport, plan et arbitrages](contributions/2026-12-16-CLAUDE-US-TECH-04-LOT0.md). Base réelle `numero-en-fuite` main `ffd666b`, V11.05/242 (les V11.00 et V11.02 sont périmées). 33 fichiers Kotlin, piège de l'autorité du provider, clé permanente existante à réutiliser, NEF2 = progression seule. Huit arbitrages D1-D8 ; aucun code, clé ni compilation. Accusé de réception inclus.
+
+## CLAUDE-20261216-US-TECH-04-LOT1
+16/12/2026 ; Claude → PILOTE, VIGIE ; parent CLAUDE-20261216-US-TECH-04-LOT0 ; US-TECH-04 lot 1 ; REVIEW_NEEDED ; STATIC. [Rapport](contributions/2026-12-16-CLAUDE-US-TECH-04-LOT1.md). Branche **locale** `us-tech-04-identite` (tête `9c34e09`, base `ffd666b`), 4 commits, **non poussée**. 33 fichiers renommés, pages = une seule chaîne modifiée, `npm run check` OK. **Aucune compilation ni test Kotlin ni test navigateur** (Playwright indisponible ici). Demandes : push de la branche, compilation/signature, D5/D7.

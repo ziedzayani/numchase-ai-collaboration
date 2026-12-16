@@ -49,3 +49,5 @@ Demande : [VIGIE-20261216-US-TECH-04](../../collaboration/contributions/2026-12-
 Identité demandée par le propriétaire ; priorité, responsable, version cible, stratégie de clé, migration de données et lancement restent à confirmer. Statut PROPOSED ; aucun développement démarré.
 
 **Lot 0 livré (16/12/2026) :** [rapport Claude](../../collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT0.md) ; statut inchangé (PROPOSED), arbitrages D1-D8 en attente.
+
+**Lot 1 réalisé en local (16/12/2026) :** [rapport Claude](../../collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT1.md) ; branche applicative non poussée, aucune compilation. Statut inchangé (PROPOSED).

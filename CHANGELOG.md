@@ -50,3 +50,4 @@
 
 ## 2026-12-16 — US-TECH-04, lot 0 (Claude)
 - Étude seule de la migration vers com.asya.numchase : base V11.05/242, inventaire des impacts, signature, données, plan et risques. Aucun code, clé, compilation ni service touché.
+- US-TECH-04, lot 1 (Claude) : migration minimale en branche locale (applicationId, namespace, 33 fichiers Kotlin, lien de partage, documentation). Rien de poussé, rien compilé.
