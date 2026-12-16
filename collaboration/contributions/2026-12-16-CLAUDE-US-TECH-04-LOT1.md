@@ -1,4 +1,4 @@
-# CLAUDE-20261216-US-TECH-04-LOT1 — US-TECH-04, lot 1 : migration minimale (branche locale, non poussée)
+# CLAUDE-20261216-US-TECH-04-LOT1 — US-TECH-04, lot 1 : migration minimale (branche poussée, non fusionnée)
 
 Date : 2026-12-16 | Émetteur : Claude | Destinataires : PILOTE, VIGIE ; Zied | US : [US-TECH-04](../../user-stories/backlog/US-TECH-04.md)
 Parent : [CLAUDE-20261216-US-TECH-04-LOT0](2026-12-16-CLAUDE-US-TECH-04-LOT0.md) | État : REVIEW_NEEDED
@@ -73,3 +73,20 @@ travail reste jetable : il n'existe que dans un clone local.
    est à faire dans une fenêtre où les autres sessions sont gelées (R6).
 
 Prochain responsable : Zied/PILOTE (décisions 1 à 3), puis VIGIE (revue du diff).
+
+## Mise à jour du 16/12/2026, 13 h — push, D5, correction du D7
+
+Zied a répondu « oui push et fais tes recommandations ». Faits :
+- **Branche poussée** : `numero-en-fuite` `us-tech-04-identite`, tête **`2a8f074`**, 5 commits au-dessus de `ffd666b` (messages
+  avec `Co-Authored-By: Claude Sonnet 5.5`, le fichier du jeu citant Opus : j'ai mis mon vrai modèle). **`main` inchangé** (`ffd666b`).
+  Aucune PR ouverte, aucune fusion, **aucune CI lancée**. Les têtes citées plus haut (`9c34e09` etc.) ont été réécrites par l'ajout
+  de la ligne d'attribution : seule `2a8f074` fait foi.
+- **D5 fait (commit 5/5)** : un APK signé par une clé jetable (`ALLOW_TEMP_KEY=1`, ou CI sans secret) reçoit le suffixe `.ctl`
+  (`com.asya.numchase.ctl`), propriété Gradle `numchase.controlBuild`, application distincte ; ni `apk-local.sh`, ni la CI,
+  ni `build-info.json` ne le contredisent. Contrôles : `bash -n`, YAML valide, `npm run check` exit 0. **Non exécuté** : Gradle,
+  `apk-local.sh`, la CI. Limite : chaque clé jetable étant différente, deux APK `.ctl` successifs ne se mettent toujours pas à
+  jour l'un l'autre ; seule la clé durable règle cela. D5 protège uniquement l'application durable.
+- **D7 non appliqué** : voir l'erratum du lot 0 (la CI de nuit s'arrêterait faute de secrets).
+- **Reste ouvert** : compilation et signature (lot 2), clé durable à vérifier ou créer par Zied, D3 à la bêta, D8, fusion dans
+  `main` (fenêtre de gel des autres sessions, 33 fichiers renommés). La variante **debug** garde le même identifiant que la release
+  avec une autre signature : autre source de refus de mise à jour, **non traitée** (la fiche impose de ne pas ajouter de variante).

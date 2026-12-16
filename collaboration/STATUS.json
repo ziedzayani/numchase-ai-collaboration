@@ -240,11 +240,14 @@
       "game_main": "ffd666b",
       "game_version": "11.05 / 242",
       "implementation_started": true,
-      "pushed": false,
+      "pushed": true,
       "local_branch": "us-tech-04-identite",
-      "local_head": "9c34e09",
+      "local_head": "2a8f074",
       "compiled": false,
-      "us_status": "PROPOSED"
+      "us_status": "PROPOSED",
+      "remote_branch": "us-tech-04-identite",
+      "merged": false,
+      "ci_run": false
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

@@ -344,3 +344,18 @@ depuis ce dépôt). Effets sur ce rapport, sans changer son état (lot 0, REVIEW
 Conclusion : la migration devient une **simple bascule d'identité** pour le propriétaire (installation neuve, aucune donnée
 personnelle à préserver sur appareil). Le lot 0, le plan des lots 1 et 2 et les arbitrages D1, D2, D3, D5, D6 et D7 sont
 inchangés ; D4 et D8 deviennent à faible enjeu. Aucune action applicative n'a été entreprise.
+
+## Erratum du 16/12/2026, 13 h — état réel de la clé de signature (lu dans `docs/SIGNATURE-TEST.md` et `CLAUDE.md` du jeu)
+
+Mon § 5 présentait la « clé permanente » comme existante et réutilisable. **C'était trop affirmatif.**
+- Seule l'**empreinte** est dans le dépôt (README, `EXPECTED_CERT_SHA256`). Rien ne prouve que le fichier `numero.jks` existe
+  encore ; la procédure du jeu (`docs/SIGNATURE-TEST.md` § 0) dit de l'utiliser s'il existe, **sinon d'en créer une nouvelle**
+  (par le propriétaire, sur son ordinateur).
+- Les **secrets de signature de la CI ne sont pas en place** (`CLAUDE.md` du jeu, décision du 26/11/2026) : la CI de nuit signe
+  aujourd'hui avec une clé jetable. Mon D7 (« la CI refuse de publier sans clé permanente ») aurait donc **arrêté la
+  publication de nuit** : **non appliqué**, remplacé par D5 (voir lot 1).
+- Le jeu précise que cette clé de TEST **n'est pas** la clé commerciale Play, alors que `CLOTURE-US05` parle de l'importer comme
+  clé de signature Play. **Contradiction entre deux documents du jeu** : ma recommandation D3 est à reprendre à la bêta, pas
+  maintenant. Rien n'est installé ni créé côté Play : aucun coût à décider plus tard.
+- Conséquence sur D2 : **« réutiliser la clé » devient « réutiliser si le fichier existe, sinon en créer une nouvelle »**, selon
+  la procédure du jeu, par Zied. Comme rien n'est installé, une clé neuve n'a aucun coût de migration. Non fait ici.
