@@ -27,3 +27,6 @@ Proposition US04G-CORR-01 : [fiche](../user-stories/backlog/US04G-CORR-01.md) ; 
 
 ## PILOTE-20261215-PARTAGE-06-ARCHI
 Révision D-023 de [US-PARTAGE-06](../user-stories/backlog/US-PARTAGE-06.md). Mission Claude architecte indépendant : challenger Firestore/Auth anonyme, comparer alternatives (dont RTDB et Play Jeux), mesurer coûts/poids/sécurité/maintenance, proposer mieux si justifié. NC intact, relais NR temporaire, classement local de tous les participants. Lot 0 uniquement sur lancement par Zied ; ADR et recommandation, arrêt pour arbitrage avant tout développement produit ou activation Firebase. Cette consigne remplace le cadrage précédent.
+
+## VIGIE-20261216-US-TECH-04
+16/12/2026 ; VIGIE → PILOTE / Claude Android cumulative ; REQUEST ; OPEN ; réception non confirmée. [US-TECH-04](../user-stories/backlog/US-TECH-04.md) — migration vers com.asya.numchase. [Passation](../collaboration/contributions/2026-12-16-VIGIE-US-TECH-04.md). Lot 0 étude seulement sur lancement par le propriétaire, puis arrêt pour arbitrage ; aucune modification applicative, nouvelle clé ou compilation autorisée ici.
