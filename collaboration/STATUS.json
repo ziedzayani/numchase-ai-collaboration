@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-15",
-  "contributor": "PILOTE",
+  "updated_at": "2026-12-16",
+  "contributor": "VIGIE",
   "repository_visibility": "public",
   "scope": "documentation_only",
   "game": {
@@ -27,6 +27,13 @@
       "date": "2026-12-15",
       "version": "10.98",
       "version_code": 235
+    },
+    "main_observed": {
+      "ref": "96ae469d758cef4713cc0433a11e6e37f5a4260f",
+      "version": "11.10",
+      "version_code": 247,
+      "date": "2026-12-16",
+      "scope": "US-TECH-04 fusionnée dans main (avance rapide depuis b4132fc, V11.09/246)"
     }
   },
   "sessions": [
@@ -192,6 +199,64 @@
       "evidence_level": "EMULATOR",
       "game_main": "ced7be7",
       "game_version": "11.00 / 237"
+    },
+    {
+      "id": "VIGIE-20261216-US-TECH-04",
+      "from": "VIGIE",
+      "to": "PILOTE / Claude Android cumulative",
+      "status": "OPEN",
+      "reference": "collaboration/contributions/2026-12-16-VIGIE-US-TECH-04.md",
+      "us": "US-TECH-04",
+      "implementation_started": false,
+      "us_status": "PROPOSED",
+      "scope": "lot 0 étude seule sur lancement propriétaire",
+      "receipt_confirmed": false
+    },
+    {
+      "id": "CLAUDE-20261216-US-TECH-04-LOT0",
+      "from": "Claude",
+      "to": "PILOTE / VIGIE",
+      "status": "REVIEW_NEEDED",
+      "parent": "VIGIE-20261216-US-TECH-04",
+      "reference": "collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT0.md",
+      "us": "US-TECH-04",
+      "evidence_level": "STATIC",
+      "game_main": "ffd666b",
+      "game_version": "11.05 / 242",
+      "implementation_started": false,
+      "us_status": "PROPOSED",
+      "receipt_confirmed": true,
+      "scope": "lot 0 étude seule ; arbitrages D1-D8 requis avant lot 1"
+    },
+    {
+      "id": "CLAUDE-20261216-US-TECH-04-LOT1",
+      "from": "Claude",
+      "to": "PILOTE / VIGIE",
+      "status": "REVIEW_NEEDED",
+      "parent": "CLAUDE-20261216-US-TECH-04-LOT0",
+      "reference": "collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT1.md",
+      "us": "US-TECH-04",
+      "evidence_level": "COMPILATION",
+      "game_main": "2409017",
+      "game_version": "11.10 / 247",
+      "implementation_started": true,
+      "pushed": true,
+      "local_branch": "us-tech-04-identite",
+      "local_head": "96ae469",
+      "compiled": true,
+      "us_status": "PROPOSED",
+      "remote_branch": "us-tech-04-identite",
+      "merged": true,
+      "ci_run": false,
+      "compiled_variant": "control APK, temp key, com.asya.numchase.ctl",
+      "apk_bytes": 12725906,
+      "apk_sha256": "820c85e96e40b15920ee0fbdbd61121cb40ecfab3e271c2ae8e7404055d72f0d",
+      "kotlin_tests": "83 run, 0 failed, 1 skipped",
+      "merged_main_into_branch": true,
+      "merged_into_main": "96ae469",
+      "previous_main": "b4132fc",
+      "browser_tests_run": false,
+      "backup_tag": "backup-avant-us-tech-04 (local seulement)"
     }
   ],
   "next": "Finaliser thème et fusion; audit cumulatif; téléphones; novices; corrections; bêta sur accord",

@@ -29,6 +29,7 @@ Les dossiers implemented signifient implémentation rapportée par les sources, 
 | [US-TECH-01](implemented/US-TECH-01.md) | Migration Kotlin | Rapporté | V10.75 historique |
 | [US-TECH-02](implemented/US-TECH-02.md) | API36 | Rapporté | V10.75 puis V10.88 |
 | [US-TECH-03](implemented/US-TECH-03.md) | Externalisation images / confidentialité Wi-Fi / TEST-PROD | Rapporté | V10.83/85 ; physique restant |
+| [US-TECH-04](backlog/US-TECH-04.md) | Migration identité Android vers com.asya.numchase | PROPOSED — cible demandée, réalisation non autorisée | Priorité haute proposée, lot 0 étude ; base/version à confirmer ; [demande VIGIE](../collaboration/contributions/2026-12-16-VIGIE-US-TECH-04.md) ; [lot 0 Claude](../collaboration/contributions/2026-12-16-CLAUDE-US-TECH-04-LOT0.md) |
 | [US-EVENT-01](implemented/US-EVENT-01.md) | Événements dynamiques / Studio | Rapporté | V10.64 selon H ; recette DEV non faite |
 | [US-PAUSE-01-CORR-01](backlog/US-PAUSE-01-CORR-01.md) | Suspension continue Pause → parcours du numéro → fermeture | Présente V10.93, non validée | BUG-020, contrôle statique 15/12 |
 
