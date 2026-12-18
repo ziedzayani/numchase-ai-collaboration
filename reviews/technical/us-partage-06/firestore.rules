@@ -1,0 +1,62 @@
+rules_version = '2';
+// US-PARTAGE-06 — relais temporaire des résultats de « Défie un ami » (projet Firebase DÉDIÉ au relais, distinct du
+// commerce et des événements). Une boîte = un document relay/{id}, id = <jour UTC de création>-<26 signes au hasard>.
+// Elle ne contient qu'un champ : r, une entrée par participant = un texte « NR (14 signes) » ou « NR prénom ».
+//
+// Garanties, vérifiées par server/test-emulator/relay-rules.test.mjs :
+//  - identité obligatoire (compte anonyme) ; jamais de liste, jamais de suppression ;
+//  - une écriture AJOUTE exactement une entrée, sous la clé de son auteur
+//    (k + 24 premiers signes du SHA-256 de « uid:id » : jamais l'UID lui-même) ; aucune entrée existante n'est modifiée ni retirée, par personne (correction demandée par PILOTE) ;
+//  - 99 entrées au plus (100 participants avec le lanceur, dont le résultat est dans le code NC) ;
+//  - écriture du jour de création (veille tolérée : fuseaux) jusqu'à 8 jours calendaires après ; lecture 30 jours ;
+//  - tout le reste de la base est fermé.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function okId(id) {
+      return id.matches('^[0-9]{5}-[A-HJ-NP-Z2-9]{26}$');
+    }
+    function start(id) {
+      return timestamp.value(int(id.split('-')[0]) * 86400000);
+    }
+    function open(id) {
+      return request.time >= start(id) - duration.value(1, 'd')
+        && request.time < start(id) + duration.value(8, 'd');
+    }
+    function key(id) {
+      return 'k' + hashing.sha256(request.auth.uid + ':' + id).toHexString().lower()[0:24];
+    }
+    // une entrée : les 14 signes du NR, puis au besoin un espace et le prénom (24 signes au plus, sur une ligne)
+    function entry(e) {
+      return e is string && e.matches('^[A-HJ-NP-Z2-9]{14}( [^\\n\\r]{1,24})?$');
+    }
+    // forme du document APRÈS l'écriture : un seul champ, une map bornée, mon entrée valable
+    function shape(id) {
+      return request.resource.data.keys().hasOnly(['r'])
+        && request.resource.data.r is map
+        && request.resource.data.r.size() <= 99
+        && key(id) in request.resource.data.r
+        && entry(request.resource.data.r[key(id)]);
+    }
+
+    match /relay/{id} {
+      allow get: if request.auth != null && okId(id)
+        && request.time < start(id) + duration.value(30, 'd');
+
+      // la première réponse crée la boîte : elle ne contient que l'entrée de son auteur
+      allow create: if request.auth != null && okId(id) && open(id) && shape(id)
+        && request.resource.data.r.size() == 1;
+
+      // les suivantes ajoutent UNE entrée, la leur, et ne touchent à rien d'autre
+      allow update: if request.auth != null && okId(id) && open(id) && shape(id)
+        && resource.data.r is map
+        && request.resource.data.r.size() == resource.data.r.size() + 1
+        && request.resource.data.r.diff(resource.data.r).addedKeys() == [key(id)].toSet()
+        && request.resource.data.r.diff(resource.data.r).affectedKeys() == [key(id)].toSet();
+
+      allow list, delete: if false;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

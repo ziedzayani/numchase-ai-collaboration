@@ -401,3 +401,65 @@ Documentation officielle, relue le 2026-12-15 :
 
 Les pages de quotas, de tarifs, de limites et d'App Check sont longues : l'outil de lecture n'en a couvert que les
 100 000 premiers signes. Ce qui manquait est noté « non mesuré » ou « à vérifier » dans ce document.
+
+---
+
+## 13. Révision du 15/12/2026 après arbitrage et développement (lots 1 et 2)
+
+Zied a validé l'architecture A′ le 15/12/2026 et autorisé les lots 1 et 2 en local et en émulateur. Les sections 1 à
+12 ci-dessus sont laissées telles qu'elles ont été arbitrées ; cette section dit ce qui a changé depuis. Détail :
+[rapport des lots 1 et 2](../../collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOTS-1-2.md) et
+[audit des règles](../../reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md).
+
+### Décisions de Zied appliquées
+- Firestore, compte anonyme, API REST Kotlin sans SDK ; NC et NR inchangés ; aucun appel à la création ni au partage.
+- **100 participants** par défi, lanceur compris (99 réponses), au lieu de 20 ; aucun plafond du nombre de défis.
+- Participation 7 jours, lecture 30 jours, historique gardé sur le téléphone.
+- App Check, lien HTTPS, projet réel, purge planifiée : non décidés, hors des lots 1 et 2.
+
+### Erreurs de l'ADR corrigées
+- **Règles (§ 6)** : le brouillon laissait un participant déjà inscrit modifier ou supprimer une entrée (faille
+  signalée par PILOTE). Corrigé et exécuté en émulateur : voir l'audit.
+- **Piège annoncé au § 2** (« une référence qui commencerait par NR ferait échouer l'invitation sur un ancien
+  client ») : **faux avec le format retenu**. La référence fait 26 signes d'un seul tenant ; les expressions qui
+  lisent un NC ou un NR exigent une fin de code après 15 ou 14 signes et ne peuvent donc pas s'y accrocher. Vérifié
+  par le bloc de tests (le message entier n'est jamais lu comme un NR, et un ancien jeu y retrouve le NC).
+- **Lien (§ 6)** : pas de lien HTTPS dans les lots 1 et 2. L'invitation est le message actuel, où la référence suit
+  le code : `NC-XXXXX-XXXXX-XXXXX~20802-…`.
+
+### Choix revus pendant le développement
+| Sujet | ADR | Réalisé | Raison, preuve |
+|---|---|---|---|
+| Entrée d'un participant | map `{c, n}` | texte « NR » ou « NR prénom » | Règle plus simple (plus de champ en trop possible) ; réponse à 100 participants : 34 941 → 10 587 octets (émulateur) |
+| Clé d'un participant | SHA-256 entier (64 signes) | 24 premiers signes (96 bits) | Même garantie pour 99 entrées, réponse plus légère ; découpage accepté par les règles (émulateur) |
+| Réponse de l'API | par défaut | `prettyPrint=false` | Sans mise en page |
+| Identité perdue | pas de nouvel envoi automatique | une nouvelle identité est créée, mais le jeu ne renvoie jamais un résultat déjà parti et garde la clé de son dépôt | Sinon un nettoyage des comptes anonymes bloquerait tous les anciens joueurs ; testé (pas de doublon de soi) |
+| Conflit d'écriture | non prévu | HTTP 409 réessayé 3 fois, puis « en attente » | Constaté en émulateur : 150 écritures simultanées → 99 réussies d'emblée, les autres en 409 ou 403 |
+| Lignes par page | — | 6, et 4 sous 640 px de haut | Le classement tient sans défilement en 320 × 568 |
+
+### Coûts recalculés pour 100 participants
+Tailles mesurées en émulateur (API REST, hors en-têtes et TLS) : boîte de 99 réponses avec prénoms courts 10 587
+octets ; boîte la plus lourde possible 14 854 octets.
+
+| Défi complet | Écritures | Lectures | Octets sortants (ordre de grandeur) | Défis par jour dans le quota gratuit |
+|---|---:|---:|---:|---:|
+| 5 joueurs | 4 | 2 à 6 | ≈ 3 ko | 5 000 (écritures) |
+| 20 joueurs | 19 | 2 à 21 | ≈ 60 ko | 1 052 (écritures) |
+| 100 joueurs | 99 | 2 à 101 | ≈ 0,5 Mo en écriture, 10,6 ko par lecture | 202 (écritures) |
+
+- La réponse à une écriture rend toute la boîte : pour un défi de 100, c'est en moyenne 5 ko par écriture. Si de
+  très grands défis devenaient courants, une optimisation existe : demander une réponse vide à l'écriture
+  (`mask`) et ne lire le classement qu'à l'ouverture. Elle coûte une lecture de plus par ami ; je ne la recommande
+  pas tant que les défis restent petits.
+- Le quota d'écriture reste la limite : 20 000 réponses déposées par jour, quelle que soit la taille des défis.
+
+### Ajout du 15/12 : option « Même enquête pour tous »
+Demandée par Zied après la validation. Cochée par défaut, elle ne change rien. Décochée, chaque joueur joue une
+enquête qui lui est propre, aux mêmes réglages ; sa graine est dérivée de celle du défi et de l'identifiant de son
+téléphone, donc jamais retirée. L'architecture du relais n'est pas touchée : la boîte, le NR et les règles portent
+toujours la graine du défi, et le signal tient sur un bit libre du NC. Ce que l'option ne peut pas donner : un
+classement strictement équitable, puisque les enquêtes diffèrent ; le classement le dit.
+
+### Niveau de preuve à ce jour
+Compilation, tests JUnit, suite du jeu sur navigateur avec relais simulé, règles et client réel en **émulateur**.
+Rien sur un service réel ni sur un téléphone.

@@ -90,3 +90,4 @@ Approuvé : NC inchangé, relais temporaire équivalent NR, stockage et calcul l
 
 ## 10. Rapports liés
 - 15/12/2026 — lot 0, Claude : [ADR-001](../../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md) et [rapport CLAUDE-20261215-PARTAGE-06-LOT0](../../collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOT0.md). Proposition non arbitrée ; la fiche ci-dessus reste la spécification.
+- 15/12/2026 — lots 1 et 2, Claude : [rapport CLAUDE-20261215-PARTAGE-06-LOTS-1-2](../../collaboration/contributions/2026-12-15-CLAUDE-US-PARTAGE-06-LOTS-1-2.md), [audit des règles Firestore](../../reviews/technical/us-partage-06/2026-12-15-AUDIT-REGLES-FIRESTORE.md), [ADR-001 § 13](../../decisions/adr/ADR-001-US-PARTAGE-06-relais-defi.md). Décisions de Zied du 15/12 (A′, 100 participants, 7 et 30 jours) rapportées dans ce rapport, à consigner par PILOTE.
